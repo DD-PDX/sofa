@@ -1,5 +1,5 @@
 {
-  "update_hash": "sha256:a2decae2884e885b0d92294c97b061913470d5c8bc9813f035fd7c172f225c66",
+  "update_hash": "sha256:6244a0bc42e2fdabc6e0e949b7176b7cae64273c505f349bb4b1638528b7846a",
   "devices": [
     {
       "name": "iPhone 2G",
@@ -1988,6 +1988,76 @@
       "platform": "t8152",
       "cpid": 33106,
       "bdid": 36
+    },
+    {
+      "name": "iPhone Duo",
+      "identifier": "iPhone19,4",
+      "platform": "t8160",
+      "cpid": 33120,
+      "bdid": 14
+    },
+    {
+      "name": "HomePod mini 2",
+      "identifier": "AudioAccessory11,1",
+      "platform": "t8310",
+      "cpid": 33552,
+      "bdid": 66
+    },
+    {
+      "name": "MacBook Pro (14-inch PROLED XDR, M5 Max)",
+      "identifier": "Mac17,11",
+      "platform": "t6050",
+      "cpid": 24656,
+      "bdid": 4
+    },
+    {
+      "name": "MacBook Pro (14-inch PROLED XDR, M5 Pro)",
+      "identifier": "Mac17,13",
+      "platform": "t6050",
+      "cpid": 24656,
+      "bdid": 20
+    },
+    {
+      "name": "MacBook Pro (16-inch PROLED XDR, M5 Max)",
+      "identifier": "Mac17,10",
+      "platform": "t6050",
+      "cpid": 24656,
+      "bdid": 6
+    },
+    {
+      "name": "MacBook Pro (16-inch PROLED XDR, M5 Pro)",
+      "identifier": "Mac17,12",
+      "platform": "t6050",
+      "cpid": 24656,
+      "bdid": 22
+    },
+    {
+      "name": "iMac (24-inch, M6)",
+      "identifier": "Mac18,2",
+      "platform": "t8152",
+      "cpid": 33106,
+      "bdid": 38
+    },
+    {
+      "name": "MacBook Pro (14-inch, M6)",
+      "identifier": "Mac18,1",
+      "platform": "t8152",
+      "cpid": 33106,
+      "bdid": 34
+    },
+    {
+      "name": "iPad mini (A20 Pro, WiFi)",
+      "identifier": "iPad19,1",
+      "platform": "t8160",
+      "cpid": 33120,
+      "bdid": 4
+    },
+    {
+      "name": "iPad mini (A20 Pro, Cellular)",
+      "identifier": "iPad19,2",
+      "platform": "t8160",
+      "cpid": 33120,
+      "bdid": 6
     }
   ],
   "latest_versions": {
@@ -2000,6 +2070,24 @@
   },
   "signing_status": {
     "MacBookPro18,1": [
+      {
+        "version": "27.2.1",
+        "buildid": "26B131",
+        "signed": true,
+        "signing_started": null,
+        "signing_stopped": null,
+        "url": "https://updates.cdn-apple.com/2026FallFCS/c202a724-db7e-4d56-917b-110aa0226507/UniversalMac_27.2.1_26B131_Restore.ipsw",
+        "filesize": 25595954706
+      },
+      {
+        "version": "27.2",
+        "buildid": "26B123",
+        "signed": true,
+        "signing_started": null,
+        "signing_stopped": null,
+        "url": "https://updates.cdn-apple.com/2026FallFCS/c9671975-52db-4fb5-9af2-00217169ba8d/UniversalMac_27.2_26B123_Restore.ipsw",
+        "filesize": 25595669503
+      },
       {
         "version": "27.0.1",
         "buildid": "26A434",
@@ -2588,9 +2676,27 @@
     ],
     "iPad13,16": [
       {
+        "version": "27.2.1",
+        "buildid": "24B156",
+        "signed": true,
+        "signing_started": null,
+        "signing_stopped": null,
+        "url": "https://updates.cdn-apple.com/2026FallFCS/9eb31055-25a2-4ca6-803b-5303a87e5034/iPad_Spring_2022_27.2.1_24B156_Restore.ipsw",
+        "filesize": 11734704771
+      },
+      {
+        "version": "27.2",
+        "buildid": "24B119",
+        "signed": true,
+        "signing_started": null,
+        "signing_stopped": null,
+        "url": "https://updates.cdn-apple.com/2026FallFCS/cd9ea34b-1243-4e28-9341-6adeb9c79e8f/iPad_Spring_2022_27.2_24B119_Restore.ipsw",
+        "filesize": 11734723044
+      },
+      {
         "version": "27.0.1",
         "buildid": "24A446",
-        "signed": true,
+        "signed": false,
         "signing_started": null,
         "signing_stopped": null,
         "url": "https://updates.cdn-apple.com/2026FallFCS/d2a71f59-ed65-4d58-9962-f162a5ecf4a0/iPad_Spring_2022_27.0.1_24A446_Restore.ipsw",
@@ -3193,9 +3299,27 @@
     ],
     "iPhone14,2": [
       {
+        "version": "27.2.1",
+        "buildid": "24B156",
+        "signed": true,
+        "signing_started": null,
+        "signing_stopped": null,
+        "url": "https://updates.cdn-apple.com/2026FallFCS/80225b56-9d95-4c5c-b19d-e0840380c258/iPhone14,2_27.2.1_24B156_Restore.ipsw",
+        "filesize": 11548938339
+      },
+      {
+        "version": "27.2",
+        "buildid": "24B119",
+        "signed": true,
+        "signing_started": null,
+        "signing_stopped": null,
+        "url": "https://updates.cdn-apple.com/2026FallFCS/f1b55dac-7e4b-4958-8d7f-eeb46b1515ae/iPhone14,2_27.2_24B119_Restore.ipsw",
+        "filesize": 11548971321
+      },
+      {
         "version": "27.0.1",
         "buildid": "24A446",
-        "signed": true,
+        "signed": false,
         "signing_started": null,
         "signing_stopped": null,
         "url": "https://updates.cdn-apple.com/2026FallFCS/1306f1ec-7ef0-4d94-92ba-dbcbcf9e8d3d/iPhone14,2_27.0.1_24A446_Restore.ipsw",
@@ -3924,9 +4048,27 @@
     ],
     "iPhone15,2": [
       {
+        "version": "27.2.1",
+        "buildid": "24B156",
+        "signed": true,
+        "signing_started": null,
+        "signing_stopped": null,
+        "url": "https://updates.cdn-apple.com/2026FallFCS/c8706739-7c62-4ce1-82dd-5cae7bb63fbe/iPhone15,2_27.2.1_24B156_Restore.ipsw",
+        "filesize": 11595753374
+      },
+      {
+        "version": "27.2",
+        "buildid": "24B119",
+        "signed": true,
+        "signing_started": null,
+        "signing_stopped": null,
+        "url": "https://updates.cdn-apple.com/2026FallFCS/af566c65-4bae-4e61-ab68-8406b4def41c/iPhone15,2_27.2_24B119_Restore.ipsw",
+        "filesize": 11595790190
+      },
+      {
         "version": "27.0.1",
         "buildid": "24A446",
-        "signed": true,
+        "signed": false,
         "signing_started": null,
         "signing_stopped": null,
         "url": "https://updates.cdn-apple.com/2026FallFCS/5ea9a343-0bef-4b52-a7d9-3d72742c3d2f/iPhone15,2_27.0.1_24A446_Restore.ipsw",
@@ -4538,12 +4680,12 @@
     ]
   },
   "macos_ipsw": {
-    "version": "27.0.1",
-    "build": "26A434",
-    "url": "https://updates.cdn-apple.com/2026FallFCS/59241290-5d51-4ca8-9df4-31624b9a4eac/UniversalMac_27.0.1_26A434_Restore.ipsw",
+    "version": "27.2.1",
+    "build": "26B131",
+    "url": "https://updates.cdn-apple.com/2026FallFCS/c202a724-db7e-4d56-917b-110aa0226507/UniversalMac_27.2.1_26B131_Restore.ipsw",
     "apple_slug": "unknown",
-    "fetch_timestamp": "2026-10-21T20:17:15.321104610Z"
+    "fetch_timestamp": "2026-11-10T00:44:41.004703310Z"
   },
-  "total_devices": 284,
-  "total_firmwares": 281
+  "total_devices": 294,
+  "total_firmwares": 289
 }
