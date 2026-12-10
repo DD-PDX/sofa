@@ -25,7 +25,7 @@ export default defineConfig({
     nav: [
       { text: 'macOS', link: '/macos/goldengate' },
       { text: 'iOS/iPadOS', link: '/ios/ios27' },
-      { text: 'Safari', link: '/safari/safari26' },
+      { text: 'Safari', link: '/safari/safari27' },
       { text: 'tvOS', link: '/tvos/tvos27' },
       { text: 'visionOS', link: '/visionos/visionos27' },
       { text: 'watchOS', link: '/watchos/watchos27' },
@@ -67,12 +67,14 @@ export default defineConfig({
           { text: 'iOS/iPadOS 27', link: '/ios/ios27' },
           { text: 'iOS/iPadOS 26', link: '/ios/ios26' },
           { text: 'iOS/iPadOS 18', link: '/ios/ios18' },
-          { text: 'iOS/iPadOS 17', link: '/ios/ios17' },
+          // No longer in the v2 feeds (no data); the page stays reachable by URL.
+          // { text: 'iOS/iPadOS 17', link: '/ios/ios17' },
         ]
       },
       {
         text: 'Safari',
         items: [
+          { text: 'Safari 27', link: '/safari/safari27' },
           { text: 'Safari 26', link: '/safari/safari26' },
           { text: 'Safari 18', link: '/safari/safari18' },
         ]
@@ -82,7 +84,8 @@ export default defineConfig({
         items: [
           { text: 'tvOS 27', link: '/tvos/tvos27' },
           { text: 'tvOS 26', link: '/tvos/tvos26' },
-          { text: 'tvOS 18', link: '/tvos/tvos18' },
+          // No longer in the v2 feeds (no data); the page stays reachable by URL.
+          // { text: 'tvOS 18', link: '/tvos/tvos18' },
         ]
       },
       {
@@ -98,7 +101,8 @@ export default defineConfig({
         items: [
           { text: 'watchOS 27', link: '/watchos/watchos27' },
           { text: 'watchOS 26', link: '/watchos/watchos26' },
-          { text: 'watchOS 11', link: '/watchos/watchos11' },
+          // No longer in the v2 feeds (no data); the page stays reachable by URL.
+          // { text: 'watchOS 11', link: '/watchos/watchos11' },
         ]
       },
       {

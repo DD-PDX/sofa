@@ -1,13 +1,64 @@
 {
-  "etag": "b739dc3aa7f80668a0b58c0e4c9f8b5c425887e3e833fed720939670bb9987ac",
+  "etag": "23d5977898f792fdf6ec0e1f17ed9401a8af1ede380359c0a5c91ee51b1d6a5a",
   "data": {
     "PublicAssetSets": {
       "iOS": [
         {
+          "ProductVersion": "17.7.11",
+          "Build": "21H461",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "iPad7,1",
+            "iPad7,2",
+            "iPad7,3",
+            "iPad7,4",
+            "iPad7,5",
+            "iPad7,6"
+          ]
+        },
+        {
+          "ProductVersion": "9.6.4",
+          "Build": "20U512",
+          "PostingDate": "2026-11-09",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "Watch4,1",
+            "Watch4,2",
+            "Watch4,3",
+            "Watch4,4",
+            "Watch5,1",
+            "Watch5,10",
+            "Watch5,11",
+            "Watch5,12",
+            "Watch5,2",
+            "Watch5,3",
+            "Watch5,4",
+            "Watch5,9",
+            "Watch6,1",
+            "Watch6,10",
+            "Watch6,11",
+            "Watch6,12",
+            "Watch6,13",
+            "Watch6,14",
+            "Watch6,15",
+            "Watch6,16",
+            "Watch6,17",
+            "Watch6,18",
+            "Watch6,2",
+            "Watch6,3",
+            "Watch6,4",
+            "Watch6,6",
+            "Watch6,7",
+            "Watch6,8",
+            "Watch6,9"
+          ]
+        },
+        {
           "ProductVersion": "27.2.1",
           "Build": "24B92034",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPhone19,4"
           ]
@@ -16,7 +67,7 @@
           "ProductVersion": "8.8.2",
           "Build": "19U526",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch3,1",
             "Watch3,2",
@@ -45,10 +96,20 @@
           ]
         },
         {
+          "ProductVersion": "18.7.12",
+          "Build": "22H6390",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "iPad7,11",
+            "iPad7,12"
+          ]
+        },
+        {
           "ProductVersion": "27.2.1",
           "Build": "24B9156",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad19,1",
             "iPad19,2"
@@ -58,7 +119,7 @@
           "ProductVersion": "26.6.1",
           "Build": "23U95",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch6,1",
             "Watch6,10",
@@ -83,7 +144,7 @@
           "ProductVersion": "27.2.1",
           "Build": "24S132",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch7,1",
             "Watch7,10",
@@ -113,8 +174,8 @@
         {
           "ProductVersion": "26.7.3",
           "Build": "23H131",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad11,1",
             "iPad11,2",
@@ -122,118 +183,22 @@
             "iPad11,4",
             "iPad11,6",
             "iPad11,7",
-            "iPad12,1",
-            "iPad12,2",
-            "iPad13,1",
-            "iPad13,10",
-            "iPad13,11",
-            "iPad13,16",
-            "iPad13,17",
-            "iPad13,18",
-            "iPad13,19",
-            "iPad13,2",
-            "iPad13,4",
-            "iPad13,5",
-            "iPad13,6",
-            "iPad13,7",
-            "iPad13,8",
-            "iPad13,9",
-            "iPad14,1",
-            "iPad14,10",
-            "iPad14,11",
-            "iPad14,2",
-            "iPad14,3",
-            "iPad14,4",
-            "iPad14,5",
-            "iPad14,6",
-            "iPad14,8",
-            "iPad14,9",
-            "iPad15,3",
-            "iPad15,4",
-            "iPad15,5",
-            "iPad15,6",
-            "iPad15,7",
-            "iPad15,8",
-            "iPad16,1",
-            "iPad16,10",
-            "iPad16,11",
-            "iPad16,2",
-            "iPad16,3",
-            "iPad16,4",
-            "iPad16,5",
-            "iPad16,6",
-            "iPad16,8",
-            "iPad16,9",
-            "iPad17,1",
-            "iPad17,2",
-            "iPad17,3",
-            "iPad17,4",
             "iPad8,1",
-            "iPad8,10",
-            "iPad8,11",
-            "iPad8,12",
             "iPad8,2",
             "iPad8,3",
             "iPad8,4",
             "iPad8,5",
             "iPad8,6",
             "iPad8,7",
-            "iPad8,8",
-            "iPad8,9",
-            "iPhone12,1",
-            "iPhone12,3",
-            "iPhone12,5",
-            "iPhone12,8",
-            "iPhone13,1",
-            "iPhone13,2",
-            "iPhone13,3",
-            "iPhone13,4",
-            "iPhone14,2",
-            "iPhone14,3",
-            "iPhone14,4",
-            "iPhone14,5",
-            "iPhone14,6",
-            "iPhone14,7",
-            "iPhone14,8",
-            "iPhone15,2",
-            "iPhone15,3",
-            "iPhone15,4",
-            "iPhone15,5",
-            "iPhone16,1",
-            "iPhone16,2",
-            "iPhone17,1",
-            "iPhone17,2",
-            "iPhone17,3",
-            "iPhone17,4",
-            "iPhone17,5",
-            "iPhone18,1",
-            "iPhone18,2",
-            "iPhone18,3",
-            "iPhone18,4",
-            "iPhone18,5"
-          ]
-        },
-        {
-          "ProductVersion": "27.2",
-          "Build": "24K6154",
-          "PostingDate": "2026-11-02",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "AppleTV18,1"
+            "iPad8,8"
           ]
         },
         {
           "ProductVersion": "26.7.3",
-          "Build": "23H6131",
+          "Build": "23H131",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
-            "iPad11,1",
-            "iPad11,2",
-            "iPad11,3",
-            "iPad11,4",
-            "iPad11,6",
-            "iPad11,7",
             "iPad12,1",
             "iPad12,2",
             "iPad13,1",
@@ -280,17 +245,9 @@
             "iPad17,2",
             "iPad17,3",
             "iPad17,4",
-            "iPad8,1",
             "iPad8,10",
             "iPad8,11",
             "iPad8,12",
-            "iPad8,2",
-            "iPad8,3",
-            "iPad8,4",
-            "iPad8,5",
-            "iPad8,6",
-            "iPad8,7",
-            "iPad8,8",
             "iPad8,9",
             "iPhone12,1",
             "iPhone12,3",
@@ -326,50 +283,21 @@
           ]
         },
         {
-          "ProductVersion": "16.7.16",
-          "Build": "20H6392",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "iPad6,11",
-            "iPad6,12",
-            "iPad6,3",
-            "iPad6,4",
-            "iPad6,7",
-            "iPad6,8",
-            "iPhone10,1",
-            "iPhone10,2",
-            "iPhone10,3",
-            "iPhone10,4",
-            "iPhone10,5",
-            "iPhone10,6"
-          ]
-        },
-        {
-          "ProductVersion": "27.2",
-          "Build": "24V514",
-          "PostingDate": "2026-10-30",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "HomeAccessory17,1",
-            "HomeAccessory17,2"
-          ]
-        },
-        {
-          "ProductVersion": "27.2",
-          "Build": "24K122",
-          "PostingDate": "2026-11-02",
-          "ExpirationDate": "2027-02-08",
+          "ProductVersion": "27.2.1",
+          "Build": "24K6157",
+          "PostingDate": "2026-11-18",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "AppleTV11,1",
-            "AppleTV14,1"
+            "AppleTV14,1",
+            "AppleTV18,1"
           ]
         },
         {
-          "ProductVersion": "27.2",
-          "Build": "24K122",
-          "PostingDate": "2026-10-26",
-          "ExpirationDate": "2027-02-08",
+          "ProductVersion": "27.2.1",
+          "Build": "24K6157",
+          "PostingDate": "2026-11-13",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "AudioAccessory1,1",
             "AudioAccessory11,1",
@@ -378,10 +306,225 @@
           ]
         },
         {
-          "ProductVersion": "16.7.16",
-          "Build": "20H392",
+          "ProductVersion": "10.6.2",
+          "Build": "21U6594",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "Watch4,1",
+            "Watch4,2",
+            "Watch4,3",
+            "Watch4,4",
+            "Watch5,1",
+            "Watch5,10",
+            "Watch5,11",
+            "Watch5,12",
+            "Watch5,2",
+            "Watch5,3",
+            "Watch5,4",
+            "Watch5,9"
+          ]
+        },
+        {
+          "ProductVersion": "26.7.3",
+          "Build": "23H6131",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "iPad11,1",
+            "iPad11,2",
+            "iPad11,3",
+            "iPad11,4",
+            "iPad11,6",
+            "iPad11,7",
+            "iPad8,1",
+            "iPad8,2",
+            "iPad8,3",
+            "iPad8,4",
+            "iPad8,5",
+            "iPad8,6",
+            "iPad8,7",
+            "iPad8,8"
+          ]
+        },
+        {
+          "ProductVersion": "26.7.3",
+          "Build": "23H6131",
+          "PostingDate": "2026-11-09",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "iPad12,1",
+            "iPad12,2",
+            "iPad13,1",
+            "iPad13,10",
+            "iPad13,11",
+            "iPad13,16",
+            "iPad13,17",
+            "iPad13,18",
+            "iPad13,19",
+            "iPad13,2",
+            "iPad13,4",
+            "iPad13,5",
+            "iPad13,6",
+            "iPad13,7",
+            "iPad13,8",
+            "iPad13,9",
+            "iPad14,1",
+            "iPad14,10",
+            "iPad14,11",
+            "iPad14,2",
+            "iPad14,3",
+            "iPad14,4",
+            "iPad14,5",
+            "iPad14,6",
+            "iPad14,8",
+            "iPad14,9",
+            "iPad15,3",
+            "iPad15,4",
+            "iPad15,5",
+            "iPad15,6",
+            "iPad15,7",
+            "iPad15,8",
+            "iPad16,1",
+            "iPad16,10",
+            "iPad16,11",
+            "iPad16,2",
+            "iPad16,3",
+            "iPad16,4",
+            "iPad16,5",
+            "iPad16,6",
+            "iPad16,8",
+            "iPad16,9",
+            "iPad17,1",
+            "iPad17,2",
+            "iPad17,3",
+            "iPad17,4",
+            "iPad8,10",
+            "iPad8,11",
+            "iPad8,12",
+            "iPad8,9",
+            "iPhone12,1",
+            "iPhone12,3",
+            "iPhone12,5",
+            "iPhone12,8",
+            "iPhone13,1",
+            "iPhone13,2",
+            "iPhone13,3",
+            "iPhone13,4",
+            "iPhone14,2",
+            "iPhone14,3",
+            "iPhone14,4",
+            "iPhone14,5",
+            "iPhone14,6",
+            "iPhone14,7",
+            "iPhone14,8",
+            "iPhone15,2",
+            "iPhone15,3",
+            "iPhone15,4",
+            "iPhone15,5",
+            "iPhone16,1",
+            "iPhone16,2",
+            "iPhone17,1",
+            "iPhone17,2",
+            "iPhone17,3",
+            "iPhone17,4",
+            "iPhone17,5",
+            "iPhone18,1",
+            "iPhone18,2",
+            "iPhone18,3",
+            "iPhone18,4",
+            "iPhone18,5"
+          ]
+        },
+        {
+          "ProductVersion": "26.6.1",
+          "Build": "23U6095",
+          "PostingDate": "2026-11-09",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "Watch6,1",
+            "Watch6,10",
+            "Watch6,11",
+            "Watch6,12",
+            "Watch6,13",
+            "Watch6,14",
+            "Watch6,15",
+            "Watch6,16",
+            "Watch6,17",
+            "Watch6,18",
+            "Watch6,2",
+            "Watch6,3",
+            "Watch6,4",
+            "Watch6,6",
+            "Watch6,7",
+            "Watch6,8",
+            "Watch6,9"
+          ]
+        },
+        {
+          "ProductVersion": "12.5.8",
+          "Build": "16H88",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "iPad4,1",
+            "iPad4,2",
+            "iPad4,3",
+            "iPad4,4",
+            "iPad4,5",
+            "iPad4,6",
+            "iPad4,7",
+            "iPad4,8",
+            "iPad4,9",
+            "iPhone6,1",
+            "iPhone6,2",
+            "iPhone7,1",
+            "iPhone7,2",
+            "iPod7,1"
+          ]
+        },
+        {
+          "ProductVersion": "9.6.4",
+          "Build": "20U6512",
+          "PostingDate": "2026-11-09",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "Watch4,1",
+            "Watch4,2",
+            "Watch4,3",
+            "Watch4,4",
+            "Watch5,1",
+            "Watch5,10",
+            "Watch5,11",
+            "Watch5,12",
+            "Watch5,2",
+            "Watch5,3",
+            "Watch5,4",
+            "Watch5,9",
+            "Watch6,1",
+            "Watch6,10",
+            "Watch6,11",
+            "Watch6,12",
+            "Watch6,13",
+            "Watch6,14",
+            "Watch6,15",
+            "Watch6,16",
+            "Watch6,17",
+            "Watch6,18",
+            "Watch6,2",
+            "Watch6,3",
+            "Watch6,4",
+            "Watch6,6",
+            "Watch6,7",
+            "Watch6,8",
+            "Watch6,9"
+          ]
+        },
+        {
+          "ProductVersion": "16.7.16",
+          "Build": "20H6392",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad6,11",
             "iPad6,12",
@@ -398,10 +541,42 @@
           ]
         },
         {
+          "ProductVersion": "16.7.16",
+          "Build": "20H392",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "iPad6,11",
+            "iPad6,12",
+            "iPad6,3",
+            "iPad6,4",
+            "iPad6,7",
+            "iPad6,8",
+            "iPhone10,1",
+            "iPhone10,2",
+            "iPhone10,3",
+            "iPhone10,4",
+            "iPhone10,5",
+            "iPhone10,6"
+          ]
+        },
+        {
+          "ProductVersion": "6.3.1",
+          "Build": "17U6224",
+          "PostingDate": "2026-11-09",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "Watch2,3",
+            "Watch2,4",
+            "Watch2,6",
+            "Watch2,7"
+          ]
+        },
+        {
           "ProductVersion": "27.2.1",
           "Build": "24B156",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad12,1",
             "iPad12,2",
@@ -492,8 +667,8 @@
         {
           "ProductVersion": "27.2.1",
           "Build": "24B91034",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPhone19,4"
           ]
@@ -501,8 +676,18 @@
         {
           "ProductVersion": "26.6.1",
           "Build": "23L781",
-          "PostingDate": "2026-11-02",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-18",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "AppleTV5,3",
+            "AppleTV6,2"
+          ]
+        },
+        {
+          "ProductVersion": "26.6.1",
+          "Build": "23L6781",
+          "PostingDate": "2026-11-18",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "AppleTV5,3",
             "AppleTV6,2"
@@ -512,7 +697,7 @@
           "ProductVersion": "11.6.2",
           "Build": "22U95",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch6,1",
             "Watch6,10",
@@ -543,10 +728,54 @@
           ]
         },
         {
+          "ProductVersion": "8.8.2",
+          "Build": "19U6526",
+          "PostingDate": "2026-11-09",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "Watch3,1",
+            "Watch3,2",
+            "Watch3,3",
+            "Watch3,4",
+            "Watch4,1",
+            "Watch4,2",
+            "Watch4,3",
+            "Watch4,4",
+            "Watch5,1",
+            "Watch5,10",
+            "Watch5,11",
+            "Watch5,12",
+            "Watch5,2",
+            "Watch5,3",
+            "Watch5,4",
+            "Watch5,9",
+            "Watch6,1",
+            "Watch6,2",
+            "Watch6,3",
+            "Watch6,4",
+            "Watch6,6",
+            "Watch6,7",
+            "Watch6,8",
+            "Watch6,9"
+          ]
+        },
+        {
+          "ProductVersion": "6.3.1",
+          "Build": "17U224",
+          "PostingDate": "2026-11-09",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "Watch2,3",
+            "Watch2,4",
+            "Watch2,6",
+            "Watch2,7"
+          ]
+        },
+        {
           "ProductVersion": "27.2.1",
           "Build": "24B6156",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad12,1",
             "iPad12,2",
@@ -635,319 +864,20 @@
           ]
         },
         {
-          "ProductVersion": "18.7.12",
-          "Build": "22H390",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ProductVersion": "27.3",
+          "Build": "24V669",
+          "PostingDate": "2026-12-10",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
-            "iPad7,11",
-            "iPad7,12",
-            "iPhone11,2",
-            "iPhone11,4",
-            "iPhone11,6",
-            "iPhone11,8"
-          ]
-        },
-        {
-          "ProductVersion": "15.8.8",
-          "Build": "19H422",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "iPad5,1",
-            "iPad5,2",
-            "iPad5,3",
-            "iPad5,4",
-            "iPhone8,1",
-            "iPhone8,2",
-            "iPhone8,4",
-            "iPhone9,1",
-            "iPhone9,2",
-            "iPhone9,3",
-            "iPhone9,4",
-            "iPod9,1"
-          ]
-        },
-        {
-          "ProductVersion": "12.5.8",
-          "Build": "16H6088",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "iPad4,1",
-            "iPad4,2",
-            "iPad4,3",
-            "iPad4,4",
-            "iPad4,5",
-            "iPad4,6",
-            "iPad4,7",
-            "iPad4,8",
-            "iPad4,9",
-            "iPhone6,1",
-            "iPhone6,2",
-            "iPhone7,1",
-            "iPhone7,2",
-            "iPod7,1"
-          ]
-        },
-        {
-          "ProductVersion": "17.7.11",
-          "Build": "21H461",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "iPad7,1",
-            "iPad7,2",
-            "iPad7,3",
-            "iPad7,4",
-            "iPad7,5",
-            "iPad7,6"
-          ]
-        },
-        {
-          "ProductVersion": "9.6.4",
-          "Build": "20U512",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "Watch4,1",
-            "Watch4,2",
-            "Watch4,3",
-            "Watch4,4",
-            "Watch5,1",
-            "Watch5,10",
-            "Watch5,11",
-            "Watch5,12",
-            "Watch5,2",
-            "Watch5,3",
-            "Watch5,4",
-            "Watch5,9",
-            "Watch6,1",
-            "Watch6,10",
-            "Watch6,11",
-            "Watch6,12",
-            "Watch6,13",
-            "Watch6,14",
-            "Watch6,15",
-            "Watch6,16",
-            "Watch6,17",
-            "Watch6,18",
-            "Watch6,2",
-            "Watch6,3",
-            "Watch6,4",
-            "Watch6,6",
-            "Watch6,7",
-            "Watch6,8",
-            "Watch6,9"
-          ]
-        },
-        {
-          "ProductVersion": "18.7.12",
-          "Build": "22H6390",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "iPad7,11",
-            "iPad7,12"
-          ]
-        },
-        {
-          "ProductVersion": "10.6.2",
-          "Build": "21U6594",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "Watch4,1",
-            "Watch4,2",
-            "Watch4,3",
-            "Watch4,4",
-            "Watch5,1",
-            "Watch5,10",
-            "Watch5,11",
-            "Watch5,12",
-            "Watch5,2",
-            "Watch5,3",
-            "Watch5,4",
-            "Watch5,9"
-          ]
-        },
-        {
-          "ProductVersion": "26.6.1",
-          "Build": "23U6095",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "Watch6,1",
-            "Watch6,10",
-            "Watch6,11",
-            "Watch6,12",
-            "Watch6,13",
-            "Watch6,14",
-            "Watch6,15",
-            "Watch6,16",
-            "Watch6,17",
-            "Watch6,18",
-            "Watch6,2",
-            "Watch6,3",
-            "Watch6,4",
-            "Watch6,6",
-            "Watch6,7",
-            "Watch6,8",
-            "Watch6,9"
-          ]
-        },
-        {
-          "ProductVersion": "12.5.8",
-          "Build": "16H88",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "iPad4,1",
-            "iPad4,2",
-            "iPad4,3",
-            "iPad4,4",
-            "iPad4,5",
-            "iPad4,6",
-            "iPad4,7",
-            "iPad4,8",
-            "iPad4,9",
-            "iPhone6,1",
-            "iPhone6,2",
-            "iPhone7,1",
-            "iPhone7,2",
-            "iPod7,1"
-          ]
-        },
-        {
-          "ProductVersion": "9.6.4",
-          "Build": "20U6512",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "Watch4,1",
-            "Watch4,2",
-            "Watch4,3",
-            "Watch4,4",
-            "Watch5,1",
-            "Watch5,10",
-            "Watch5,11",
-            "Watch5,12",
-            "Watch5,2",
-            "Watch5,3",
-            "Watch5,4",
-            "Watch5,9",
-            "Watch6,1",
-            "Watch6,10",
-            "Watch6,11",
-            "Watch6,12",
-            "Watch6,13",
-            "Watch6,14",
-            "Watch6,15",
-            "Watch6,16",
-            "Watch6,17",
-            "Watch6,18",
-            "Watch6,2",
-            "Watch6,3",
-            "Watch6,4",
-            "Watch6,6",
-            "Watch6,7",
-            "Watch6,8",
-            "Watch6,9"
-          ]
-        },
-        {
-          "ProductVersion": "6.3.1",
-          "Build": "17U6224",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "Watch2,3",
-            "Watch2,4",
-            "Watch2,6",
-            "Watch2,7"
-          ]
-        },
-        {
-          "ProductVersion": "26.6.1",
-          "Build": "23L6781",
-          "PostingDate": "2026-11-02",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "AppleTV5,3",
-            "AppleTV6,2"
-          ]
-        },
-        {
-          "ProductVersion": "27.2",
-          "Build": "24K6122",
-          "PostingDate": "2026-11-02",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "AppleTV11,1",
-            "AppleTV14,1"
-          ]
-        },
-        {
-          "ProductVersion": "27.2",
-          "Build": "24K6122",
-          "PostingDate": "2026-10-26",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "AudioAccessory1,1",
-            "AudioAccessory11,1",
-            "AudioAccessory5,1",
-            "AudioAccessory6,1"
-          ]
-        },
-        {
-          "ProductVersion": "8.8.2",
-          "Build": "19U6526",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "Watch3,1",
-            "Watch3,2",
-            "Watch3,3",
-            "Watch3,4",
-            "Watch4,1",
-            "Watch4,2",
-            "Watch4,3",
-            "Watch4,4",
-            "Watch5,1",
-            "Watch5,10",
-            "Watch5,11",
-            "Watch5,12",
-            "Watch5,2",
-            "Watch5,3",
-            "Watch5,4",
-            "Watch5,9",
-            "Watch6,1",
-            "Watch6,2",
-            "Watch6,3",
-            "Watch6,4",
-            "Watch6,6",
-            "Watch6,7",
-            "Watch6,8",
-            "Watch6,9"
-          ]
-        },
-        {
-          "ProductVersion": "6.3.1",
-          "Build": "17U224",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "Watch2,3",
-            "Watch2,4",
-            "Watch2,6",
-            "Watch2,7"
+            "HomeAccessory17,1",
+            "HomeAccessory17,2"
           ]
         },
         {
           "ProductVersion": "27.2.1",
           "Build": "24S6132",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch7,1",
             "Watch7,10",
@@ -977,27 +907,52 @@
         {
           "ProductVersion": "27.2.1",
           "Build": "24B8156",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad19,1",
             "iPad19,2"
           ]
         },
         {
-          "ProductVersion": "27.2",
-          "Build": "24K154",
-          "PostingDate": "2026-11-02",
-          "ExpirationDate": "2027-02-08",
+          "ProductVersion": "18.7.12",
+          "Build": "22H390",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
-            "AppleTV18,1"
+            "iPad7,11",
+            "iPad7,12",
+            "iPhone11,2",
+            "iPhone11,4",
+            "iPhone11,6",
+            "iPhone11,8"
+          ]
+        },
+        {
+          "ProductVersion": "15.8.8",
+          "Build": "19H422",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "iPad5,1",
+            "iPad5,2",
+            "iPad5,3",
+            "iPad5,4",
+            "iPhone8,1",
+            "iPhone8,2",
+            "iPhone8,4",
+            "iPhone9,1",
+            "iPhone9,2",
+            "iPhone9,3",
+            "iPhone9,4",
+            "iPod9,1"
           ]
         },
         {
           "ProductVersion": "10.6.2",
           "Build": "21U594",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch4,1",
             "Watch4,2",
@@ -1017,7 +972,7 @@
           "ProductVersion": "5.3.10",
           "Build": "16U711",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch2,3",
             "Watch2,4",
@@ -1034,10 +989,33 @@
           ]
         },
         {
+          "ProductVersion": "27.2.1",
+          "Build": "24K157",
+          "PostingDate": "2026-11-18",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "AppleTV11,1",
+            "AppleTV14,1",
+            "AppleTV18,1"
+          ]
+        },
+        {
+          "ProductVersion": "27.2.1",
+          "Build": "24K157",
+          "PostingDate": "2026-11-13",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "AudioAccessory1,1",
+            "AudioAccessory11,1",
+            "AudioAccessory5,1",
+            "AudioAccessory6,1"
+          ]
+        },
+        {
           "ProductVersion": "15.8.8",
           "Build": "19H6422",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad5,1",
             "iPad5,2",
@@ -1054,10 +1032,32 @@
           ]
         },
         {
+          "ProductVersion": "12.5.8",
+          "Build": "16H6088",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "iPad4,1",
+            "iPad4,2",
+            "iPad4,3",
+            "iPad4,4",
+            "iPad4,5",
+            "iPad4,6",
+            "iPad4,7",
+            "iPad4,8",
+            "iPad4,9",
+            "iPhone6,1",
+            "iPhone6,2",
+            "iPhone7,1",
+            "iPhone7,2",
+            "iPod7,1"
+          ]
+        },
+        {
           "ProductVersion": "11.6.2",
           "Build": "22U6095",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch6,1",
             "Watch6,10",
@@ -1092,8 +1092,8 @@
         {
           "ProductVersion": "14.8.9",
           "Build": "23J631",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-16",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J132AP",
             "J137AP",
@@ -1156,8 +1156,8 @@
         {
           "ProductVersion": "27.2.1",
           "Build": "26B8132",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-16",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "K114cAP",
             "K114sAP",
@@ -1168,8 +1168,8 @@
         {
           "ProductVersion": "26.7.3",
           "Build": "25G342",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-16",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J152FAP",
             "J160AP",
@@ -1239,8 +1239,8 @@
         {
           "ProductVersion": "12.7.6",
           "Build": "21H1320",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-16",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J132AP",
             "J137AP",
@@ -1305,8 +1305,8 @@
         {
           "ProductVersion": "27.2.1",
           "Build": "26B7131",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-16",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J804AP",
             "J833ctAP"
@@ -1315,8 +1315,8 @@
         {
           "ProductVersion": "11.7.11",
           "Build": "20G1443",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-16",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J132AP",
             "J137AP",
@@ -1411,8 +1411,8 @@
         {
           "ProductVersion": "13.7.8",
           "Build": "22H730",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-16",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J132AP",
             "J137AP",
@@ -1474,8 +1474,8 @@
         {
           "ProductVersion": "15.8.3",
           "Build": "24H241",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-16",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J132AP",
             "J137AP",
@@ -1549,8 +1549,8 @@
         {
           "ProductVersion": "27.2.1",
           "Build": "26B131",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-16",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J180dAP",
             "J274AP",
@@ -1619,8 +1619,8 @@
         {
           "ProductVersion": "27.2.1",
           "Build": "24N6124",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-16",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "RealityDevice14,1",
             "RealityDevice17,1"
@@ -1629,8 +1629,8 @@
         {
           "ProductVersion": "27.2.1",
           "Build": "24N124",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-11-16",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "RealityDevice14,1",
             "RealityDevice17,1"
@@ -1644,7 +1644,7 @@
           "ProductVersion": "27.0",
           "Build": "24A6437",
           "PostingDate": "2026-09-14",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad12,1",
             "iPad12,2",
@@ -1736,7 +1736,7 @@
           "ProductVersion": "27.2.1",
           "Build": "24B92034",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPhone19,4"
           ]
@@ -1745,7 +1745,7 @@
           "ProductVersion": "8.8.2",
           "Build": "19U526",
           "PostingDate": "2026-07-27",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch3,1",
             "Watch3,2",
@@ -1777,7 +1777,7 @@
           "ProductVersion": "27.2.1",
           "Build": "24S132",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch7,1",
             "Watch7,10",
@@ -1808,7 +1808,7 @@
           "ProductVersion": "26.6",
           "Build": "23L773",
           "PostingDate": "2026-08-03",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "AudioAccessory1,1",
             "AudioAccessory5,1",
@@ -1931,7 +1931,7 @@
           "ProductVersion": "26.7.3",
           "Build": "23H6131",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad11,1",
             "iPad11,2",
@@ -2034,7 +2034,7 @@
           "ProductVersion": "27.2",
           "Build": "24V514",
           "PostingDate": "2026-10-30",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-02-10",
           "SupportedDevices": [
             "HomeAccessory17,1",
             "HomeAccessory17,2"
@@ -2053,7 +2053,7 @@
           "ProductVersion": "27.2",
           "Build": "24K122",
           "PostingDate": "2026-10-26",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-02-11",
           "SupportedDevices": [
             "AppleTV11,1",
             "AppleTV14,1",
@@ -2067,7 +2067,7 @@
           "ProductVersion": "27.0",
           "Build": "24A9437",
           "PostingDate": "2026-09-14",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPhone19,2",
             "iPhone19,3",
@@ -2273,7 +2273,7 @@
           "ProductVersion": "27.2.1",
           "Build": "24B156",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad12,1",
             "iPad12,2",
@@ -2365,7 +2365,7 @@
           "ProductVersion": "26.6.1",
           "Build": "23L781",
           "PostingDate": "2026-10-26",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "AppleTV5,3",
             "AppleTV6,2"
@@ -2375,7 +2375,7 @@
           "ProductVersion": "11.6.2",
           "Build": "22U95",
           "PostingDate": "2026-07-27",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch6,1",
             "Watch6,10",
@@ -2460,7 +2460,7 @@
           "ProductVersion": "26.7",
           "Build": "23H6024",
           "PostingDate": "2026-09-14",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad11,1",
             "iPad11,2",
@@ -2671,113 +2671,20 @@
           ]
         },
         {
-          "ProductVersion": "26.6",
-          "Build": "23G6071",
-          "PostingDate": "2026-08-03",
-          "ExpirationDate": "2026-11-15",
+          "ProductVersion": "27.2",
+          "Build": "24V526",
+          "PostingDate": "2026-11-12",
+          "ExpirationDate": "2027-02-16",
           "SupportedDevices": [
-            "iPad11,1",
-            "iPad11,2",
-            "iPad11,3",
-            "iPad11,4",
-            "iPad11,6",
-            "iPad11,7",
-            "iPad12,1",
-            "iPad12,2",
-            "iPad13,1",
-            "iPad13,10",
-            "iPad13,11",
-            "iPad13,16",
-            "iPad13,17",
-            "iPad13,18",
-            "iPad13,19",
-            "iPad13,2",
-            "iPad13,4",
-            "iPad13,5",
-            "iPad13,6",
-            "iPad13,7",
-            "iPad13,8",
-            "iPad13,9",
-            "iPad14,1",
-            "iPad14,10",
-            "iPad14,11",
-            "iPad14,2",
-            "iPad14,3",
-            "iPad14,4",
-            "iPad14,5",
-            "iPad14,6",
-            "iPad14,8",
-            "iPad14,9",
-            "iPad15,3",
-            "iPad15,4",
-            "iPad15,5",
-            "iPad15,6",
-            "iPad15,7",
-            "iPad15,8",
-            "iPad16,1",
-            "iPad16,10",
-            "iPad16,11",
-            "iPad16,2",
-            "iPad16,3",
-            "iPad16,4",
-            "iPad16,5",
-            "iPad16,6",
-            "iPad16,8",
-            "iPad16,9",
-            "iPad17,1",
-            "iPad17,2",
-            "iPad17,3",
-            "iPad17,4",
-            "iPad8,1",
-            "iPad8,10",
-            "iPad8,11",
-            "iPad8,12",
-            "iPad8,2",
-            "iPad8,3",
-            "iPad8,4",
-            "iPad8,5",
-            "iPad8,6",
-            "iPad8,7",
-            "iPad8,8",
-            "iPad8,9",
-            "iPhone12,1",
-            "iPhone12,3",
-            "iPhone12,5",
-            "iPhone12,8",
-            "iPhone13,1",
-            "iPhone13,2",
-            "iPhone13,3",
-            "iPhone13,4",
-            "iPhone14,2",
-            "iPhone14,3",
-            "iPhone14,4",
-            "iPhone14,5",
-            "iPhone14,6",
-            "iPhone14,7",
-            "iPhone14,8",
-            "iPhone15,2",
-            "iPhone15,3",
-            "iPhone15,4",
-            "iPhone15,5",
-            "iPhone16,1",
-            "iPhone16,2",
-            "iPhone17,1",
-            "iPhone17,2",
-            "iPhone17,3",
-            "iPhone17,4",
-            "iPhone17,5",
-            "iPhone18,1",
-            "iPhone18,2",
-            "iPhone18,3",
-            "iPhone18,4",
-            "iPhone18,5"
+            "HomeAccessory17,1",
+            "HomeAccessory17,2"
           ]
         },
         {
           "ProductVersion": "18.7.10",
           "Build": "22H6374",
-          "PostingDate": "2026-08-17",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-09-10",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad7,11",
             "iPad7,12"
@@ -2786,7 +2693,7 @@
         {
           "ProductVersion": "18.7.10",
           "Build": "22H6374",
-          "PostingDate": "2026-08-17",
+          "PostingDate": "2026-09-10",
           "ExpirationDate": "2026-12-13",
           "SupportedDevices": [
             "iPhone11,2",
@@ -2798,8 +2705,8 @@
         {
           "ProductVersion": "12.5.8",
           "Build": "16H6088",
-          "PostingDate": "2026-08-03",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-09-10",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad4,1",
             "iPad4,2",
@@ -2821,7 +2728,7 @@
           "ProductVersion": "18.7.8",
           "Build": "22H352",
           "PostingDate": "2026-08-06",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad11,1",
             "iPad11,2",
@@ -2908,24 +2815,10 @@
           ]
         },
         {
-          "ProductVersion": "18.7.9",
-          "Build": "22H355",
-          "PostingDate": "2026-08-03",
-          "ExpirationDate": "2026-11-15",
-          "SupportedDevices": [
-            "iPad7,11",
-            "iPad7,12",
-            "iPhone11,2",
-            "iPhone11,4",
-            "iPhone11,6",
-            "iPhone11,8"
-          ]
-        },
-        {
           "ProductVersion": "17.7.11",
           "Build": "21H461",
-          "PostingDate": "2026-08-03",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-09-10",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad7,1",
             "iPad7,2",
@@ -2939,7 +2832,7 @@
           "ProductVersion": "10.6.2",
           "Build": "21U6594",
           "PostingDate": "2026-07-27",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch4,1",
             "Watch4,2",
@@ -2959,7 +2852,7 @@
           "ProductVersion": "26.6",
           "Build": "23L6773",
           "PostingDate": "2026-08-03",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "AudioAccessory1,1",
             "AudioAccessory5,1",
@@ -2990,7 +2883,7 @@
           "ProductVersion": "26.6.1",
           "Build": "23U6095",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch6,1",
             "Watch6,10",
@@ -3023,109 +2916,6 @@
             "iPhone11,4",
             "iPhone11,6",
             "iPhone11,8"
-          ]
-        },
-        {
-          "ProductVersion": "26.6",
-          "Build": "23G71",
-          "PostingDate": "2026-08-03",
-          "ExpirationDate": "2026-11-15",
-          "SupportedDevices": [
-            "iPad11,1",
-            "iPad11,2",
-            "iPad11,3",
-            "iPad11,4",
-            "iPad11,6",
-            "iPad11,7",
-            "iPad12,1",
-            "iPad12,2",
-            "iPad13,1",
-            "iPad13,10",
-            "iPad13,11",
-            "iPad13,16",
-            "iPad13,17",
-            "iPad13,18",
-            "iPad13,19",
-            "iPad13,2",
-            "iPad13,4",
-            "iPad13,5",
-            "iPad13,6",
-            "iPad13,7",
-            "iPad13,8",
-            "iPad13,9",
-            "iPad14,1",
-            "iPad14,10",
-            "iPad14,11",
-            "iPad14,2",
-            "iPad14,3",
-            "iPad14,4",
-            "iPad14,5",
-            "iPad14,6",
-            "iPad14,8",
-            "iPad14,9",
-            "iPad15,3",
-            "iPad15,4",
-            "iPad15,5",
-            "iPad15,6",
-            "iPad15,7",
-            "iPad15,8",
-            "iPad16,1",
-            "iPad16,10",
-            "iPad16,11",
-            "iPad16,2",
-            "iPad16,3",
-            "iPad16,4",
-            "iPad16,5",
-            "iPad16,6",
-            "iPad16,8",
-            "iPad16,9",
-            "iPad17,1",
-            "iPad17,2",
-            "iPad17,3",
-            "iPad17,4",
-            "iPad8,1",
-            "iPad8,10",
-            "iPad8,11",
-            "iPad8,12",
-            "iPad8,2",
-            "iPad8,3",
-            "iPad8,4",
-            "iPad8,5",
-            "iPad8,6",
-            "iPad8,7",
-            "iPad8,8",
-            "iPad8,9",
-            "iPhone12,1",
-            "iPhone12,3",
-            "iPhone12,5",
-            "iPhone12,8",
-            "iPhone13,1",
-            "iPhone13,2",
-            "iPhone13,3",
-            "iPhone13,4",
-            "iPhone14,2",
-            "iPhone14,3",
-            "iPhone14,4",
-            "iPhone14,5",
-            "iPhone14,6",
-            "iPhone14,7",
-            "iPhone14,8",
-            "iPhone15,2",
-            "iPhone15,3",
-            "iPhone15,4",
-            "iPhone15,5",
-            "iPhone16,1",
-            "iPhone16,2",
-            "iPhone17,1",
-            "iPhone17,2",
-            "iPhone17,3",
-            "iPhone17,4",
-            "iPhone17,5",
-            "iPhone18,1",
-            "iPhone18,2",
-            "iPhone18,3",
-            "iPhone18,4",
-            "iPhone18,5"
           ]
         },
         {
@@ -3231,109 +3021,6 @@
           ]
         },
         {
-          "ProductVersion": "26.6.1",
-          "Build": "23G6083",
-          "PostingDate": "2026-08-17",
-          "ExpirationDate": "2026-12-07",
-          "SupportedDevices": [
-            "iPad11,1",
-            "iPad11,2",
-            "iPad11,3",
-            "iPad11,4",
-            "iPad11,6",
-            "iPad11,7",
-            "iPad12,1",
-            "iPad12,2",
-            "iPad13,1",
-            "iPad13,10",
-            "iPad13,11",
-            "iPad13,16",
-            "iPad13,17",
-            "iPad13,18",
-            "iPad13,19",
-            "iPad13,2",
-            "iPad13,4",
-            "iPad13,5",
-            "iPad13,6",
-            "iPad13,7",
-            "iPad13,8",
-            "iPad13,9",
-            "iPad14,1",
-            "iPad14,10",
-            "iPad14,11",
-            "iPad14,2",
-            "iPad14,3",
-            "iPad14,4",
-            "iPad14,5",
-            "iPad14,6",
-            "iPad14,8",
-            "iPad14,9",
-            "iPad15,3",
-            "iPad15,4",
-            "iPad15,5",
-            "iPad15,6",
-            "iPad15,7",
-            "iPad15,8",
-            "iPad16,1",
-            "iPad16,10",
-            "iPad16,11",
-            "iPad16,2",
-            "iPad16,3",
-            "iPad16,4",
-            "iPad16,5",
-            "iPad16,6",
-            "iPad16,8",
-            "iPad16,9",
-            "iPad17,1",
-            "iPad17,2",
-            "iPad17,3",
-            "iPad17,4",
-            "iPad8,1",
-            "iPad8,10",
-            "iPad8,11",
-            "iPad8,12",
-            "iPad8,2",
-            "iPad8,3",
-            "iPad8,4",
-            "iPad8,5",
-            "iPad8,6",
-            "iPad8,7",
-            "iPad8,8",
-            "iPad8,9",
-            "iPhone12,1",
-            "iPhone12,3",
-            "iPhone12,5",
-            "iPhone12,8",
-            "iPhone13,1",
-            "iPhone13,2",
-            "iPhone13,3",
-            "iPhone13,4",
-            "iPhone14,2",
-            "iPhone14,3",
-            "iPhone14,4",
-            "iPhone14,5",
-            "iPhone14,6",
-            "iPhone14,7",
-            "iPhone14,8",
-            "iPhone15,2",
-            "iPhone15,3",
-            "iPhone15,4",
-            "iPhone15,5",
-            "iPhone16,1",
-            "iPhone16,2",
-            "iPhone17,1",
-            "iPhone17,2",
-            "iPhone17,3",
-            "iPhone17,4",
-            "iPhone17,5",
-            "iPhone18,1",
-            "iPhone18,2",
-            "iPhone18,3",
-            "iPhone18,4",
-            "iPhone18,5"
-          ]
-        },
-        {
           "ProductVersion": "27.0",
           "Build": "24J6361",
           "PostingDate": "2026-09-14",
@@ -3350,7 +3037,7 @@
           "ProductVersion": "26.6.1",
           "Build": "23L6781",
           "PostingDate": "2026-10-26",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "AppleTV5,3",
             "AppleTV6,2"
@@ -3359,7 +3046,7 @@
         {
           "ProductVersion": "26.6.2",
           "Build": "23G90",
-          "PostingDate": "2026-09-08",
+          "PostingDate": "2026-09-10",
           "ExpirationDate": "2026-12-13",
           "SupportedDevices": [
             "iPad11,1",
@@ -3463,7 +3150,7 @@
           "ProductVersion": "6.3.1",
           "Build": "17U224",
           "PostingDate": "2026-07-27",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch2,3",
             "Watch2,4",
@@ -3475,7 +3162,7 @@
           "ProductVersion": "26.7",
           "Build": "23H24",
           "PostingDate": "2026-09-14",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad11,1",
             "iPad11,2",
@@ -3617,7 +3304,7 @@
           "ProductVersion": "27.2.1",
           "Build": "24S6132",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch7,1",
             "Watch7,10",
@@ -3648,7 +3335,7 @@
           "ProductVersion": "10.6.2",
           "Build": "21U594",
           "PostingDate": "2026-07-27",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch4,1",
             "Watch4,2",
@@ -3667,7 +3354,7 @@
         {
           "ProductVersion": "26.6.2",
           "Build": "23G6090",
-          "PostingDate": "2026-09-08",
+          "PostingDate": "2026-09-10",
           "ExpirationDate": "2026-12-13",
           "SupportedDevices": [
             "iPad11,1",
@@ -3777,113 +3464,10 @@
           ]
         },
         {
-          "ProductVersion": "26.6.1",
-          "Build": "23G83",
-          "PostingDate": "2026-08-17",
-          "ExpirationDate": "2026-12-07",
-          "SupportedDevices": [
-            "iPad11,1",
-            "iPad11,2",
-            "iPad11,3",
-            "iPad11,4",
-            "iPad11,6",
-            "iPad11,7",
-            "iPad12,1",
-            "iPad12,2",
-            "iPad13,1",
-            "iPad13,10",
-            "iPad13,11",
-            "iPad13,16",
-            "iPad13,17",
-            "iPad13,18",
-            "iPad13,19",
-            "iPad13,2",
-            "iPad13,4",
-            "iPad13,5",
-            "iPad13,6",
-            "iPad13,7",
-            "iPad13,8",
-            "iPad13,9",
-            "iPad14,1",
-            "iPad14,10",
-            "iPad14,11",
-            "iPad14,2",
-            "iPad14,3",
-            "iPad14,4",
-            "iPad14,5",
-            "iPad14,6",
-            "iPad14,8",
-            "iPad14,9",
-            "iPad15,3",
-            "iPad15,4",
-            "iPad15,5",
-            "iPad15,6",
-            "iPad15,7",
-            "iPad15,8",
-            "iPad16,1",
-            "iPad16,10",
-            "iPad16,11",
-            "iPad16,2",
-            "iPad16,3",
-            "iPad16,4",
-            "iPad16,5",
-            "iPad16,6",
-            "iPad16,8",
-            "iPad16,9",
-            "iPad17,1",
-            "iPad17,2",
-            "iPad17,3",
-            "iPad17,4",
-            "iPad8,1",
-            "iPad8,10",
-            "iPad8,11",
-            "iPad8,12",
-            "iPad8,2",
-            "iPad8,3",
-            "iPad8,4",
-            "iPad8,5",
-            "iPad8,6",
-            "iPad8,7",
-            "iPad8,8",
-            "iPad8,9",
-            "iPhone12,1",
-            "iPhone12,3",
-            "iPhone12,5",
-            "iPhone12,8",
-            "iPhone13,1",
-            "iPhone13,2",
-            "iPhone13,3",
-            "iPhone13,4",
-            "iPhone14,2",
-            "iPhone14,3",
-            "iPhone14,4",
-            "iPhone14,5",
-            "iPhone14,6",
-            "iPhone14,7",
-            "iPhone14,8",
-            "iPhone15,2",
-            "iPhone15,3",
-            "iPhone15,4",
-            "iPhone15,5",
-            "iPhone16,1",
-            "iPhone16,2",
-            "iPhone17,1",
-            "iPhone17,2",
-            "iPhone17,3",
-            "iPhone17,4",
-            "iPhone17,5",
-            "iPhone18,1",
-            "iPhone18,2",
-            "iPhone18,3",
-            "iPhone18,4",
-            "iPhone18,5"
-          ]
-        },
-        {
           "ProductVersion": "5.3.10",
           "Build": "16U711",
           "PostingDate": "2026-07-27",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch2,3",
             "Watch2,4",
@@ -3903,7 +3487,7 @@
           "ProductVersion": "18.7.8",
           "Build": "22H6352",
           "PostingDate": "2026-08-06",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad11,1",
             "iPad11,2",
@@ -3990,24 +3574,10 @@
           ]
         },
         {
-          "ProductVersion": "18.7.9",
-          "Build": "22H6355",
-          "PostingDate": "2026-08-03",
-          "ExpirationDate": "2026-11-15",
-          "SupportedDevices": [
-            "iPad7,11",
-            "iPad7,12",
-            "iPhone11,2",
-            "iPhone11,4",
-            "iPhone11,6",
-            "iPhone11,8"
-          ]
-        },
-        {
           "ProductVersion": "18.7.10",
           "Build": "22H374",
-          "PostingDate": "2026-08-17",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-09-10",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad7,11",
             "iPad7,12",
@@ -4015,23 +3585,13 @@
             "iPhone11,4",
             "iPhone11,6",
             "iPhone11,8"
-          ]
-        },
-        {
-          "ProductVersion": "27.2.1",
-          "Build": "24B9156",
-          "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "iPad19,1",
-            "iPad19,2"
           ]
         },
         {
           "ProductVersion": "26.6.1",
           "Build": "23U95",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch6,1",
             "Watch6,10",
@@ -4053,10 +3613,20 @@
           ]
         },
         {
+          "ProductVersion": "27.2.1",
+          "Build": "24B9156",
+          "PostingDate": "2026-11-09",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "iPad19,1",
+            "iPad19,2"
+          ]
+        },
+        {
           "ProductVersion": "26.7.3",
           "Build": "23H131",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad11,1",
             "iPad11,2",
@@ -4156,6 +3726,31 @@
           ]
         },
         {
+          "ProductVersion": "27.2.1",
+          "Build": "24K6157",
+          "PostingDate": "2026-11-13",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "AppleTV11,1",
+            "AppleTV14,1",
+            "AppleTV18,1",
+            "AudioAccessory1,1",
+            "AudioAccessory11,1",
+            "AudioAccessory5,1",
+            "AudioAccessory6,1"
+          ]
+        },
+        {
+          "ProductVersion": "27.2.2",
+          "Build": "24V560",
+          "PostingDate": "2026-12-02",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "HomeAccessory17,1",
+            "HomeAccessory17,2"
+          ]
+        },
+        {
           "ProductVersion": "27.2",
           "Build": "24B91020",
           "PostingDate": "2026-10-26",
@@ -4168,7 +3763,7 @@
           "ProductVersion": "27.2",
           "Build": "24K6154",
           "PostingDate": "2026-11-02",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-02-11",
           "SupportedDevices": [
             "AppleTV18,1"
           ]
@@ -4176,8 +3771,8 @@
         {
           "ProductVersion": "16.7.16",
           "Build": "20H6392",
-          "PostingDate": "2026-08-03",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-09-10",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad6,11",
             "iPad6,12",
@@ -4288,8 +3883,8 @@
         {
           "ProductVersion": "16.7.16",
           "Build": "20H392",
-          "PostingDate": "2026-08-03",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-09-10",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad6,11",
             "iPad6,12",
@@ -4309,7 +3904,7 @@
           "ProductVersion": "27.2.1",
           "Build": "24B91034",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPhone19,4"
           ]
@@ -4358,7 +3953,7 @@
           "ProductVersion": "27.2.1",
           "Build": "24B6156",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad12,1",
             "iPad12,2",
@@ -4450,7 +4045,7 @@
           "ProductVersion": "27.0",
           "Build": "24A437",
           "PostingDate": "2026-09-14",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad12,1",
             "iPad12,2",
@@ -4581,7 +4176,7 @@
           "ProductVersion": "18.7.12",
           "Build": "22H390",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad7,11",
             "iPad7,12",
@@ -4594,8 +4189,8 @@
         {
           "ProductVersion": "15.8.8",
           "Build": "19H422",
-          "PostingDate": "2026-08-03",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-09-10",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad5,1",
             "iPad5,2",
@@ -4667,7 +4262,7 @@
           "ProductVersion": "9.6.4",
           "Build": "20U512",
           "PostingDate": "2026-07-27",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch4,1",
             "Watch4,2",
@@ -4704,7 +4299,7 @@
           "ProductVersion": "18.7.12",
           "Build": "22H6390",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad7,11",
             "iPad7,12"
@@ -4713,7 +4308,7 @@
         {
           "ProductVersion": "17.7.11",
           "Build": "21H6461",
-          "PostingDate": "2026-08-03",
+          "PostingDate": "2026-09-10",
           "ExpirationDate": "2026-12-13",
           "SupportedDevices": [
             "iPad7,1",
@@ -4727,8 +4322,8 @@
         {
           "ProductVersion": "12.5.8",
           "Build": "16H88",
-          "PostingDate": "2026-08-03",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-09-10",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad4,1",
             "iPad4,2",
@@ -4750,7 +4345,7 @@
           "ProductVersion": "9.6.4",
           "Build": "20U6512",
           "PostingDate": "2026-07-27",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch4,1",
             "Watch4,2",
@@ -4849,7 +4444,7 @@
           "ProductVersion": "6.3.1",
           "Build": "17U6224",
           "PostingDate": "2026-07-27",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch2,3",
             "Watch2,4",
@@ -4974,7 +4569,7 @@
           "ProductVersion": "27.2",
           "Build": "24K6122",
           "PostingDate": "2026-10-26",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-02-11",
           "SupportedDevices": [
             "AppleTV11,1",
             "AppleTV14,1",
@@ -4982,6 +4577,16 @@
             "AudioAccessory11,1",
             "AudioAccessory5,1",
             "AudioAccessory6,1"
+          ]
+        },
+        {
+          "ProductVersion": "27.2.1",
+          "Build": "24V553",
+          "PostingDate": "2026-11-18",
+          "ExpirationDate": "2027-03-02",
+          "SupportedDevices": [
+            "HomeAccessory17,1",
+            "HomeAccessory17,2"
           ]
         },
         {
@@ -5048,7 +4653,7 @@
           "ProductVersion": "8.8.2",
           "Build": "19U6526",
           "PostingDate": "2026-07-27",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch3,1",
             "Watch3,2",
@@ -5180,10 +4785,20 @@
           ]
         },
         {
+          "ProductVersion": "27.3",
+          "Build": "24V669",
+          "PostingDate": "2026-12-10",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "HomeAccessory17,1",
+            "HomeAccessory17,2"
+          ]
+        },
+        {
           "ProductVersion": "27.2.1",
           "Build": "24B8156",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad19,1",
             "iPad19,2"
@@ -5193,36 +4808,16 @@
           "ProductVersion": "27.2",
           "Build": "24K154",
           "PostingDate": "2026-11-02",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-02-11",
           "SupportedDevices": [
             "AppleTV18,1"
-          ]
-        },
-        {
-          "ProductVersion": "15.8.8",
-          "Build": "19H6422",
-          "PostingDate": "2026-08-03",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "iPad5,1",
-            "iPad5,2",
-            "iPad5,3",
-            "iPad5,4",
-            "iPhone8,1",
-            "iPhone8,2",
-            "iPhone8,4",
-            "iPhone9,1",
-            "iPhone9,2",
-            "iPhone9,3",
-            "iPhone9,4",
-            "iPod9,1"
           ]
         },
         {
           "ProductVersion": "11.6.2",
           "Build": "22U6095",
           "PostingDate": "2026-07-27",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "Watch6,1",
             "Watch6,10",
@@ -5253,6 +4848,41 @@
           ]
         },
         {
+          "ProductVersion": "15.8.8",
+          "Build": "19H6422",
+          "PostingDate": "2026-09-10",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "iPad5,1",
+            "iPad5,2",
+            "iPad5,3",
+            "iPad5,4",
+            "iPhone8,1",
+            "iPhone8,2",
+            "iPhone8,4",
+            "iPhone9,1",
+            "iPhone9,2",
+            "iPhone9,3",
+            "iPhone9,4",
+            "iPod9,1"
+          ]
+        },
+        {
+          "ProductVersion": "27.2.1",
+          "Build": "24K157",
+          "PostingDate": "2026-11-13",
+          "ExpirationDate": "2027-03-10",
+          "SupportedDevices": [
+            "AppleTV11,1",
+            "AppleTV14,1",
+            "AppleTV18,1",
+            "AudioAccessory1,1",
+            "AudioAccessory11,1",
+            "AudioAccessory5,1",
+            "AudioAccessory6,1"
+          ]
+        },
+        {
           "ProductVersion": "27.0.1",
           "Build": "24A9446",
           "PostingDate": "2026-09-28",
@@ -5268,8 +4898,8 @@
         {
           "ProductVersion": "14.8.9",
           "Build": "23J631",
-          "PostingDate": "2026-08-06",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-08-24",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J132AP",
             "J137AP",
@@ -5475,7 +5105,7 @@
           "ProductVersion": "27.2.1",
           "Build": "26B8132",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "K114cAP",
             "K114sAP",
@@ -5487,7 +5117,7 @@
           "ProductVersion": "26.7.3",
           "Build": "25G342",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J152FAP",
             "J160AP",
@@ -5632,8 +5262,8 @@
         {
           "ProductVersion": "15.7.9",
           "Build": "24G830",
-          "PostingDate": "2026-08-06",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-08-24",
+          "ExpirationDate": "2026-12-13",
           "SupportedDevices": [
             "J132AP",
             "J137AP",
@@ -5708,7 +5338,7 @@
           "ProductVersion": "15.8.3",
           "Build": "24H241",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J132AP",
             "J137AP",
@@ -5783,7 +5413,7 @@
           "ProductVersion": "27.2.1",
           "Build": "26B131",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J180dAP",
             "J274AP",
@@ -5850,8 +5480,8 @@
         {
           "ProductVersion": "26.6.2",
           "Build": "25G83",
-          "PostingDate": "2026-08-17",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-08-24",
+          "ExpirationDate": "2026-12-13",
           "SupportedDevices": [
             "J152FAP",
             "J160AP",
@@ -5984,77 +5614,6 @@
             "J873gAP",
             "J873sAP",
             "VMA2MACOSAP"
-          ]
-        },
-        {
-          "ProductVersion": "26.6.1",
-          "Build": "25G76",
-          "PostingDate": "2026-08-06",
-          "ExpirationDate": "2026-11-15",
-          "SupportedDevices": [
-            "J152FAP",
-            "J160AP",
-            "J180dAP",
-            "J185AP",
-            "J185FAP",
-            "J214KAP",
-            "J215AP",
-            "J274AP",
-            "J293AP",
-            "J313AP",
-            "J314cAP",
-            "J314sAP",
-            "J316cAP",
-            "J316sAP",
-            "J375cAP",
-            "J375dAP",
-            "J413AP",
-            "J414cAP",
-            "J414sAP",
-            "J415AP",
-            "J416cAP",
-            "J416sAP",
-            "J433AP",
-            "J434AP",
-            "J456AP",
-            "J457AP",
-            "J473AP",
-            "J474sAP",
-            "J475cAP",
-            "J475dAP",
-            "J493AP",
-            "J504AP",
-            "J514cAP",
-            "J514mAP",
-            "J514sAP",
-            "J516cAP",
-            "J516mAP",
-            "J516sAP",
-            "J575cAP",
-            "J575dAP",
-            "J604AP",
-            "J613AP",
-            "J614cAP",
-            "J614sAP",
-            "J615AP",
-            "J616cAP",
-            "J616sAP",
-            "J623AP",
-            "J624AP",
-            "J700AP",
-            "J704AP",
-            "J713AP",
-            "J714cAP",
-            "J714sAP",
-            "J715AP",
-            "J716cAP",
-            "J716sAP",
-            "J773gAP",
-            "J773sAP",
-            "J813AP",
-            "J815AP",
-            "VMA2MACOSAP",
-            "VMM-x86_64"
           ]
         },
         {
@@ -6432,8 +5991,8 @@
         {
           "ProductVersion": "12.7.6",
           "Build": "21H1320",
-          "PostingDate": "2026-08-06",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-08-24",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J132AP",
             "J137AP",
@@ -6499,7 +6058,7 @@
           "ProductVersion": "27.2.1",
           "Build": "26B7131",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J804AP",
             "J833ctAP"
@@ -6508,8 +6067,8 @@
         {
           "ProductVersion": "11.7.11",
           "Build": "20G1443",
-          "PostingDate": "2026-08-06",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-08-24",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J132AP",
             "J137AP",
@@ -6672,8 +6231,8 @@
         {
           "ProductVersion": "13.7.8",
           "Build": "22H730",
-          "PostingDate": "2026-08-06",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-08-24",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J132AP",
             "J137AP",
@@ -6820,16 +6379,6 @@
           ]
         },
         {
-          "ProductVersion": "26.6",
-          "Build": "23O770",
-          "PostingDate": "2026-08-03",
-          "ExpirationDate": "2026-11-15",
-          "SupportedDevices": [
-            "RealityDevice14,1",
-            "RealityDevice17,1"
-          ]
-        },
-        {
           "ProductVersion": "27.0.1",
           "Build": "24M6372",
           "PostingDate": "2026-09-28",
@@ -6853,7 +6402,7 @@
           "ProductVersion": "27.2.1",
           "Build": "24N124",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "RealityDevice14,1",
             "RealityDevice17,1"
@@ -6883,7 +6432,7 @@
           "ProductVersion": "27.2.1",
           "Build": "24N6124",
           "PostingDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "RealityDevice14,1",
             "RealityDevice17,1"
@@ -6902,8 +6451,8 @@
         {
           "ProductVersion": "26.6.1",
           "Build": "23O780",
-          "PostingDate": "2026-08-17",
-          "ExpirationDate": "2027-02-08",
+          "PostingDate": "2026-08-24",
+          "ExpirationDate": "2026-12-13",
           "SupportedDevices": [
             "RealityDevice14,1",
             "RealityDevice17,1"
@@ -6912,18 +6461,8 @@
         {
           "ProductVersion": "26.6.1",
           "Build": "23O6780",
-          "PostingDate": "2026-08-17",
-          "ExpirationDate": "2027-02-08",
-          "SupportedDevices": [
-            "RealityDevice14,1",
-            "RealityDevice17,1"
-          ]
-        },
-        {
-          "ProductVersion": "26.6",
-          "Build": "23O6770",
-          "PostingDate": "2026-08-03",
-          "ExpirationDate": "2026-11-15",
+          "PostingDate": "2026-08-24",
+          "ExpirationDate": "2026-12-13",
           "SupportedDevices": [
             "RealityDevice14,1",
             "RealityDevice17,1"
@@ -6939,7 +6478,7 @@
           "ProductVersionExtra": "(a)",
           "PrerequisiteBuild": "23D8133",
           "PostingDate": "2026-03-17",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "iPad11,1",
             "iPad11,2",
@@ -7046,7 +6585,7 @@
           "ProductVersionExtra": "(a)",
           "PrerequisiteBuild": "25D2140",
           "PostingDate": "2026-03-17",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J700AP"
           ]
@@ -7057,7 +6596,7 @@
           "ProductVersionExtra": "(a)",
           "PrerequisiteBuild": "25D2128",
           "PostingDate": "2026-03-17",
-          "ExpirationDate": "2027-02-08",
+          "ExpirationDate": "2027-03-10",
           "SupportedDevices": [
             "J152FAP",
             "J160AP",

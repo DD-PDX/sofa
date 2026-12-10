@@ -1,26 +1,26 @@
 {
-  "visionOS": {
-    "LastCheck": "2026-11-10T00:45:22+00:00Z",
-    "UpdateHash": "88f8565a5e3c3255eba0787f83540396a34110a9f3f5e34c7ce88d7e829289e6"
-  },
-  "macOS": {
-    "LastCheck": "2026-11-10T00:45:22+00:00Z",
-    "UpdateHash": "78f0bb0ac2140c217b3e72dd1d38fbbf372a056e6530f6f96d7dfaea5934c3dd"
-  },
   "Safari": {
-    "LastCheck": "2026-11-10T00:45:22+00:00Z",
-    "UpdateHash": "b8ae3c02d9593ed4e4366fadf97048804b2a86cc6092156ae18ca659f691f502"
-  },
-  "tvOS": {
-    "LastCheck": "2026-11-10T00:45:22+00:00Z",
-    "UpdateHash": "11d3f13e6117746fa1f204a16e9f08b0b18b2d2d41d59407ee22a5fca0927b62"
-  },
-  "watchOS": {
-    "LastCheck": "2026-11-10T00:45:22+00:00Z",
-    "UpdateHash": "929ca38289b1bab210caea1a335b83f640f71f130a3abd99b739fef12d78f8fc"
+    "LastCheck": "2026-12-10T20:12:54+00:00Z",
+    "UpdateHash": "01faf9d6ffe9a38567744d7d0cbd688c6b80f790046bdf887045b8f2176b9566"
   },
   "iOS": {
-    "LastCheck": "2026-11-10T00:45:22+00:00Z",
-    "UpdateHash": "b373e8a0c74e81ad54e5ded251da81cb5283caba066af1c030b48a3122fd3aad"
+    "LastCheck": "2026-12-10T20:12:54+00:00Z",
+    "UpdateHash": "832a42b9d2c1daab0371592b8e71dd201cc8364fc8491dfaf0a4e3f9a5341e4f"
+  },
+  "macOS": {
+    "LastCheck": "2026-12-10T20:12:54+00:00Z",
+    "UpdateHash": "8a8357b2412e3d2eee6d87dc4752577194980c570c29e86c7c38c881670b01dc"
+  },
+  "tvOS": {
+    "LastCheck": "2026-12-10T20:12:54+00:00Z",
+    "UpdateHash": "ccca8e1ec9a23dc359c447c95f74a6df3e5766ecdd02e34e2494c5d34a53d2a4"
+  },
+  "visionOS": {
+    "LastCheck": "2026-12-10T20:12:54+00:00Z",
+    "UpdateHash": "a9be41d0217fd9304a92944eb83321f39a2b5b60ee80f571091b67ad15d180cb"
+  },
+  "watchOS": {
+    "LastCheck": "2026-12-10T20:12:54+00:00Z",
+    "UpdateHash": "929ca38289b1bab210caea1a335b83f640f71f130a3abd99b739fef12d78f8fc"
   }
 }

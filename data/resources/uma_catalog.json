@@ -1,8 +1,8 @@
 {
-  "update_hash": "sha256:479b31e8136848ccad246bec03b1e555e7269bd0b4b71b4d230d72b2aea417d9",
-  "total_products": 24,
+  "update_hash": "sha256:f89ff54b16234a0b6900ea84608f69da2f52cc29d1bc01220db7cd4c09ed6d5a",
+  "total_products": 23,
   "categories": {
-    "macOS": 24
+    "macOS": 23
   },
   "catalog_url": "https://swscan.apple.com/content/catalogs/others/index-14-13-12-10.16-10.15-10.14-10.13-10.12-10.11-10.10-10.9-mountainlion-lion-snowleopard-leopard.merged-1.sucatalog",
   "products": [
@@ -74,7 +74,7 @@
       "title": "macOS Tahoe",
       "version": "26.7.3",
       "build": "25G342",
-      "posting_date": "2026-11-09T18:23:30Z",
+      "posting_date": "2026-11-16T19:34:02Z",
       "size": 18396150628,
       "download_url": "https://swcdn.apple.com/content/downloads/02/21/142-54128-A_OWMUBNYT6S/xlorkwl2msc8dgn34ayr8dk2jm8xka68z3/InstallAssistant.pkg"
     },
@@ -115,20 +115,11 @@
       "download_url": "https://swcdn.apple.com/content/downloads/37/33/140-93587-A_GRFFH93NOL/f944yaqo1cjhh2m0kxrl0zhcpg9yb9qphv/InstallAssistant.pkg"
     },
     {
-      "product_key": "140-77964",
-      "title": "macOS Tahoe",
-      "version": "26.6.1",
-      "build": "25G76",
-      "posting_date": "2026-08-06T17:22:02Z",
-      "size": 18375851507,
-      "download_url": "https://swcdn.apple.com/content/downloads/10/29/140-77964-A_0UTOTNYQBE/i3xi6sdu6ix3hinx00nytw4u0tky6oyswt/InstallAssistant.pkg"
-    },
-    {
       "product_key": "142-54123",
       "title": "macOS Sequoia",
       "version": "15.8.3",
       "build": "24H241",
-      "posting_date": "2026-11-09T18:26:56Z",
+      "posting_date": "2026-11-16T19:32:30Z",
       "size": 15674112109,
       "download_url": "https://swcdn.apple.com/content/downloads/35/30/142-54123-A_L1FDSOKH17/4v632s6ip8ranyhu7hc09akv6d5239x9tq/InstallAssistant.pkg"
     },

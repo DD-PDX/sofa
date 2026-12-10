@@ -1,9 +1,9 @@
 {
-  "SchemaVersion": "2026.04.11.2",
+  "SchemaVersion": "2026.11.15.1",
   "OSName": "visionOS",
   "Version": "2.0",
-  "UpdateHash": "a97088e682c24f8c590511ab5009181301598ece82e8c1f9d4bd185cb5468cef",
-  "LastCheck": "2026-11-10T00:45:22.746294070+00:00",
+  "UpdateHash": "b8d85ac470362be4a6470a0202304290bff1221f5e5a2117a809fdbbeae1dd80",
+  "LastCheck": "2026-12-10T20:12:54.822738662+00:00",
   "OSVersions": [
     {
       "OSVersion": "visionOS 27",
@@ -16,11 +16,22 @@
           "24N6124",
           "24N124"
         ],
-        "ReleaseDate": "2026-11-09",
-        "ExpirationDate": "2027-02-08",
+        "ReleaseDate": "2026-11-09T00:00:00Z",
+        "ExpirationDate": "2027-03-10",
         "ReleaseType": "OS",
         "SecurityInfo": "https://support.apple.com/en-us/149724",
-        "SecurityInfoContext": "visionOS has been updated to version 27.2.1, released on November 09, 2026. This update addresses 9 security issues and is the most recent approved version.",
+        "Advisory": {
+          "ID": "APPLE-SA-149724",
+          "Number": "149724",
+          "URL": "https://support.apple.com/en-us/149724",
+          "CSAF": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/149724.json",
+          "Severity": "Medium",
+          "Revision": "1",
+          "Updated": "2026-11-09T00:00:00Z",
+          "AvailableFor": "Apple Vision Pro (all models)",
+          "Source": "Apple"
+        },
+        "SecurityInfoContext": "visionOS has been updated to version 27.2.1, released on November 09, 2026. This update addresses 9 security issues (including one exploited in other products, per CISA KEV) and is the most recent approved version.",
         "SupportedDevices": [
           "RealityDevice14,1",
           "RealityDevice17,1"
@@ -28,8 +39,8 @@
         "CVEs": {
           "CVE-2026-111497": {
             "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497",
-            "InKEV": true,
-            "Severity": "High"
+            "ActivelyExploited": true,
+            "InKEV": true
           },
           "CVE-2026-113960": {},
           "CVE-2026-113961": {},
@@ -46,11 +57,12 @@
         "UniqueCVEsCount": 9,
         "DaysSincePreviousRelease": 14,
         "UpdateSummary": {
-          "Priority": "medium",
-          "Summary": "Addresses 9 security issues",
-          "Recommendation": "Update to stay secure - security fixes available",
+          "Priority": "high",
+          "Summary": "Fixes 1 vulnerability exploited in other products (CISA KEV: Google Brotli)",
+          "Recommendation": "Update soon - Apple reports no attacks on visionOS",
           "Stats": {
-            "Exploited": 0,
+            "Exploited": 1,
+            "ExploitedElsewhere": 1,
             "Critical": 0,
             "High": 0,
             "Medium": 0,
@@ -70,11 +82,22 @@
             "24N6124",
             "24N124"
           ],
-          "ReleaseDate": "2026-11-09",
-          "ExpirationDate": "2027-02-08",
+          "ReleaseDate": "2026-11-09T00:00:00Z",
+          "ExpirationDate": "2027-03-10",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/149724",
-          "SecurityInfoContext": "visionOS has been updated to version 27.2.1, released on November 09, 2026. This update addresses 9 security issues and is the most recent approved version.",
+          "Advisory": {
+            "ID": "APPLE-SA-149724",
+            "Number": "149724",
+            "URL": "https://support.apple.com/en-us/149724",
+            "CSAF": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/149724.json",
+            "Severity": "Medium",
+            "Revision": "1",
+            "Updated": "2026-11-09T00:00:00Z",
+            "AvailableFor": "Apple Vision Pro (all models)",
+            "Source": "Apple"
+          },
+          "SecurityInfoContext": "visionOS has been updated to version 27.2.1, released on November 09, 2026. This update addresses 9 security issues (including one exploited in other products, per CISA KEV) and is the most recent approved version.",
           "SupportedDevices": [
             "RealityDevice14,1",
             "RealityDevice17,1"
@@ -82,8 +105,8 @@
           "CVEs": {
             "CVE-2026-111497": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497",
-              "InKEV": true,
-              "Severity": "High"
+              "ActivelyExploited": true,
+              "InKEV": true
             },
             "CVE-2026-113960": {},
             "CVE-2026-113961": {},
@@ -100,11 +123,12 @@
           "UniqueCVEsCount": 9,
           "DaysSincePreviousRelease": 14,
           "UpdateSummary": {
-            "Priority": "medium",
-            "Summary": "Addresses 9 security issues",
-            "Recommendation": "Update to stay secure - security fixes available",
+            "Priority": "high",
+            "Summary": "Fixes 1 vulnerability exploited in other products (CISA KEV: Google Brotli)",
+            "Recommendation": "Update soon - Apple reports no attacks on visionOS",
             "Stats": {
-              "Exploited": 0,
+              "Exploited": 1,
+              "ExploitedElsewhere": 1,
               "Critical": 0,
               "High": 0,
               "Medium": 0,
@@ -123,11 +147,22 @@
             "24N6120",
             "24N120"
           ],
-          "ReleaseDate": "2026-10-26",
+          "ReleaseDate": "2026-10-26T00:00:00Z",
           "ExpirationDate": "2027-02-07",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/149526",
-          "SecurityInfoContext": "visionOS 27.2 was released on October 26, 2026. This release addressed 125 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
+          "Advisory": {
+            "ID": "APPLE-SA-149526",
+            "Number": "149526",
+            "URL": "https://support.apple.com/en-us/149526",
+            "CSAF": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/149526.json",
+            "Severity": "Medium",
+            "Revision": "1",
+            "Updated": "2026-10-26T00:00:00Z",
+            "AvailableFor": "Apple Vision Pro (all models)",
+            "Source": "Apple"
+          },
+          "SecurityInfoContext": "visionOS 27.2 was released on October 26, 2026. This release addressed 130 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [
             "RealityDevice14,1",
             "RealityDevice17,1"
@@ -148,6 +183,7 @@
             "CVE-2026-112455": {},
             "CVE-2026-112461": {},
             "CVE-2026-112464": {},
+            "CVE-2026-112465": {},
             "CVE-2026-112466": {},
             "CVE-2026-112468": {},
             "CVE-2026-112469": {},
@@ -242,6 +278,10 @@
             "CVE-2026-113915": {},
             "CVE-2026-113949": {},
             "CVE-2026-113950": {},
+            "CVE-2026-113953": {},
+            "CVE-2026-113987": {},
+            "CVE-2026-114024": {},
+            "CVE-2026-114026": {},
             "CVE-2026-65350": {},
             "CVE-2026-65385": {},
             "CVE-2026-65397": {},
@@ -260,17 +300,17 @@
             "CVE-2026-86992": {}
           },
           "ActivelyExploitedCVEs": [],
-          "UniqueCVEsCount": 125,
+          "UniqueCVEsCount": 130,
           "DaysSincePreviousRelease": 28,
           "SupersededBy": {
             "ProductVersion": "27.2.1",
             "Build": "24N6124",
-            "ReleaseDate": "2026-11-09",
+            "ReleaseDate": "2026-11-09T00:00:00Z",
             "DaysLater": 14
           },
           "UpdateSummary": {
             "Priority": "high",
-            "Summary": "Addresses 125 security issues",
+            "Summary": "Addresses 130 security issues",
             "Recommendation": "Update to stay secure - security fixes available",
             "Stats": {
               "Exploited": 0,
@@ -279,7 +319,7 @@
               "Medium": 0,
               "Low": 0,
               "Remote": 0,
-              "Total": 125
+              "Total": 130
             }
           }
         },
@@ -292,7 +332,7 @@
             "24M6372",
             "24M372"
           ],
-          "ReleaseDate": "2026-09-28",
+          "ReleaseDate": "2026-09-28T00:00:00Z",
           "ExpirationDate": "2027-01-24",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/100100",
@@ -308,7 +348,7 @@
           "SupersededBy": {
             "ProductVersion": "27.2",
             "Build": "24N6120",
-            "ReleaseDate": "2026-10-26",
+            "ReleaseDate": "2026-10-26T00:00:00Z",
             "DaysLater": 28
           },
           "UpdateSummary": {
@@ -335,10 +375,21 @@
             "24M6362",
             "24M362"
           ],
-          "ReleaseDate": "2026-09-14",
+          "ReleaseDate": "2026-09-14T00:00:00Z",
           "ExpirationDate": "2026-12-27",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/149038",
+          "Advisory": {
+            "ID": "APPLE-SA-149038",
+            "Number": "149038",
+            "URL": "https://support.apple.com/en-us/149038",
+            "CSAF": "https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/security/149038.json",
+            "Severity": "Medium",
+            "Revision": "4",
+            "Updated": "2026-10-26T19:02:02Z",
+            "AvailableFor": "Apple Vision Pro (all models)",
+            "Source": "Apple"
+          },
           "SecurityInfoContext": "visionOS 27.0 was released on September 14, 2026. This release addressed 148 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [
             "RealityDevice14,1",
@@ -500,7 +551,7 @@
           "SupersededBy": {
             "ProductVersion": "27.0.1",
             "Build": "24M6372",
-            "ReleaseDate": "2026-09-28",
+            "ReleaseDate": "2026-09-28T00:00:00Z",
             "DaysLater": 14
           },
           "UpdateSummary": {
@@ -531,8 +582,8 @@
           "23O780",
           "23O6780"
         ],
-        "ReleaseDate": "2026-08-17",
-        "ExpirationDate": "2027-02-08",
+        "ReleaseDate": "2026-08-17T00:00:00Z",
+        "ExpirationDate": "2026-12-13",
         "ReleaseType": "OS",
         "SecurityInfo": "https://support.apple.com/en-us/148353",
         "SecurityInfoContext": "visionOS has been updated to version 26.6.1, released on August 17, 2026. This update addresses 2 security issues and is the most recent approved version.",
@@ -572,8 +623,8 @@
             "23O780",
             "23O6780"
           ],
-          "ReleaseDate": "2026-08-17",
-          "ExpirationDate": "2027-02-08",
+          "ReleaseDate": "2026-08-17T00:00:00Z",
+          "ExpirationDate": "2026-12-13",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/148353",
           "SecurityInfoContext": "visionOS has been updated to version 26.6.1, released on August 17, 2026. This update addresses 2 security issues and is the most recent approved version.",
@@ -607,20 +658,13 @@
           "UpdateName": "visionOS 26.6",
           "ProductName": "visionOS",
           "ProductVersion": "26.6",
-          "Build": "23O770",
-          "AllBuilds": [
-            "23O770",
-            "23O6770"
-          ],
-          "ReleaseDate": "2026-07-27",
-          "ExpirationDate": "2026-11-15",
+          "Build": "",
+          "AllBuilds": [],
+          "ReleaseDate": "2026-07-27T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/128070",
           "SecurityInfoContext": "visionOS 26.6 was released on July 27, 2026. This release addressed 104 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
-          "SupportedDevices": [
-            "RealityDevice14,1",
-            "RealityDevice17,1"
-          ],
+          "SupportedDevices": [],
           "CVEs": {
             "CVE-2026-28979": {},
             "CVE-2026-39868": {},
@@ -733,7 +777,7 @@
           "SupersededBy": {
             "ProductVersion": "26.6.1",
             "Build": "23O780",
-            "ReleaseDate": "2026-08-17",
+            "ReleaseDate": "2026-08-17T00:00:00Z",
             "DaysLater": 21
           },
           "UpdateSummary": {
@@ -757,7 +801,7 @@
           "ProductVersion": "26.5",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2026-05-11",
+          "ReleaseDate": "2026-05-11T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/127120",
           "SecurityInfoContext": "visionOS 26.5 was released on May 11, 2026. This release addressed 51 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
@@ -820,8 +864,8 @@
           "DaysSincePreviousRelease": 48,
           "SupersededBy": {
             "ProductVersion": "26.6",
-            "Build": "23O770",
-            "ReleaseDate": "2026-07-27",
+            "Build": "",
+            "ReleaseDate": "2026-07-27T00:00:00Z",
             "DaysLater": 77
           },
           "UpdateSummary": {
@@ -845,7 +889,7 @@
           "ProductVersion": "26.4",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2026-03-24",
+          "ReleaseDate": "2026-03-24T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/126799",
           "SecurityInfoContext": "visionOS 26.4 was released on March 24, 2026. This release addressed 32 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
@@ -890,7 +934,7 @@
           "SupersededBy": {
             "ProductVersion": "26.5",
             "Build": "",
-            "ReleaseDate": "2026-05-11",
+            "ReleaseDate": "2026-05-11T00:00:00Z",
             "DaysLater": 48
           },
           "UpdateSummary": {
@@ -914,7 +958,7 @@
           "ProductVersion": "26.3.1",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2026-02-26",
+          "ReleaseDate": "2026-02-26T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/100100",
           "SecurityInfoContext": "visionOS 26.3.1 was released on February 26, 2026. This update has no published CVE entries. Newer updates are now available, so please check to see if they apply to your devices.",
@@ -926,7 +970,7 @@
           "SupersededBy": {
             "ProductVersion": "26.4",
             "Build": "",
-            "ReleaseDate": "2026-03-24",
+            "ReleaseDate": "2026-03-24T00:00:00Z",
             "DaysLater": 26
           },
           "UpdateSummary": {
@@ -950,21 +994,23 @@
           "ProductVersion": "26.3",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2026-02-11",
+          "ReleaseDate": "2026-02-11T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/126353",
-          "SecurityInfoContext": "visionOS 26.3 was released on February 11, 2026. This release addressed 31 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
+          "SecurityInfoContext": "visionOS 26.3 was released on February 11, 2026. This release addressed 31 security issues (including 3 actively exploited vulnerabilities). Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [],
           "CVEs": {
             "CVE-2025-14174": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-14174",
+              "ActivelyExploited": true,
               "InKEV": true,
-              "Severity": "High"
+              "AppleExploitationNotes": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 26."
             },
             "CVE-2025-43529": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-43529",
+              "ActivelyExploited": true,
               "InKEV": true,
-              "Severity": "High"
+              "AppleExploitationNotes": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 26."
             },
             "CVE-2025-59375": {},
             "CVE-2026-20608": {},
@@ -996,8 +1042,9 @@
             "CVE-2026-20677": {},
             "CVE-2026-20700": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-20700",
+              "ActivelyExploited": true,
               "InKEV": true,
-              "Severity": "High"
+              "AppleExploitationNotes": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 26."
             }
           },
           "ActivelyExploitedCVEs": [
@@ -1010,15 +1057,15 @@
           "SupersededBy": {
             "ProductVersion": "26.3.1",
             "Build": "",
-            "ReleaseDate": "2026-02-26",
+            "ReleaseDate": "2026-02-26T00:00:00Z",
             "DaysLater": 15
           },
           "UpdateSummary": {
-            "Priority": "high",
-            "Summary": "Addresses 31 security issues",
-            "Recommendation": "Update to stay secure - security fixes available",
+            "Priority": "critical",
+            "Summary": "Contains 3 actively exploited vulnerabilities",
+            "Recommendation": "Update immediately - actively exploited vulnerabilities",
             "Stats": {
-              "Exploited": 0,
+              "Exploited": 3,
               "Critical": 0,
               "High": 0,
               "Medium": 0,
@@ -1034,25 +1081,27 @@
           "ProductVersion": "26.2",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2025-12-12",
+          "ReleaseDate": "2025-12-12T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/125891",
-          "SecurityInfoContext": "visionOS 26.2 was released on December 12, 2025. This release addressed 29 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
+          "SecurityInfoContext": "visionOS 26.2 was released on December 12, 2025. This release addressed 29 security issues (including 2 actively exploited vulnerabilities). Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [],
           "CVEs": {
             "CVE-2024-7264": {},
             "CVE-2025-14174": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-14174",
+              "ActivelyExploited": true,
               "InKEV": true,
-              "Severity": "High"
+              "AppleExploitationNotes": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 26."
             },
             "CVE-2025-43428": {},
             "CVE-2025-43501": {},
             "CVE-2025-43511": {},
             "CVE-2025-43529": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-43529",
+              "ActivelyExploited": true,
               "InKEV": true,
-              "Severity": "High"
+              "AppleExploitationNotes": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 26."
             },
             "CVE-2025-43531": {},
             "CVE-2025-43532": {},
@@ -1087,15 +1136,15 @@
           "SupersededBy": {
             "ProductVersion": "26.3",
             "Build": "",
-            "ReleaseDate": "2026-02-11",
+            "ReleaseDate": "2026-02-11T00:00:00Z",
             "DaysLater": 61
           },
           "UpdateSummary": {
-            "Priority": "high",
-            "Summary": "Addresses 29 security issues",
-            "Recommendation": "Update to stay secure - security fixes available",
+            "Priority": "critical",
+            "Summary": "Contains 2 actively exploited vulnerabilities",
+            "Recommendation": "Update immediately - actively exploited vulnerabilities",
             "Stats": {
-              "Exploited": 0,
+              "Exploited": 2,
               "Critical": 0,
               "High": 0,
               "Medium": 0,
@@ -1111,10 +1160,10 @@
           "ProductVersion": "26.1",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2025-11-03",
+          "ReleaseDate": "2025-11-03T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/125638",
-          "SecurityInfoContext": "visionOS 26.1 was released on November 03, 2025. This release addressed 46 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
+          "SecurityInfoContext": "visionOS 26.1 was released on November 03, 2025. This release addressed 46 security issues (including 2 actively exploited vulnerabilities). Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [],
           "CVEs": {
             "CVE-2025-43379": {},
@@ -1163,13 +1212,13 @@
             "CVE-2025-43507": {},
             "CVE-2025-43510": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-43510",
-              "InKEV": true,
-              "Severity": "High"
+              "ActivelyExploited": true,
+              "InKEV": true
             },
             "CVE-2025-43520": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-43520",
-              "InKEV": true,
-              "Severity": "High"
+              "ActivelyExploited": true,
+              "InKEV": true
             }
           },
           "ActivelyExploitedCVEs": [
@@ -1181,15 +1230,15 @@
           "SupersededBy": {
             "ProductVersion": "26.2",
             "Build": "",
-            "ReleaseDate": "2025-12-12",
+            "ReleaseDate": "2025-12-12T00:00:00Z",
             "DaysLater": 39
           },
           "UpdateSummary": {
-            "Priority": "high",
-            "Summary": "Addresses 46 security issues",
-            "Recommendation": "Update to stay secure - security fixes available",
+            "Priority": "critical",
+            "Summary": "Contains 2 actively exploited vulnerabilities",
+            "Recommendation": "Update immediately - actively exploited vulnerabilities",
             "Stats": {
-              "Exploited": 0,
+              "Exploited": 2,
               "Critical": 0,
               "High": 0,
               "Medium": 0,
@@ -1205,7 +1254,7 @@
           "ProductVersion": "26.0.1",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2025-09-29",
+          "ReleaseDate": "2025-09-29T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/125338",
           "SecurityInfoContext": "visionOS 26.0.1 was released on September 29, 2025. This release addressed one security issue. Newer updates are now available, so please check to see if they apply to your devices.",
@@ -1219,7 +1268,7 @@
           "SupersededBy": {
             "ProductVersion": "26.1",
             "Build": "",
-            "ReleaseDate": "2025-11-03",
+            "ReleaseDate": "2025-11-03T00:00:00Z",
             "DaysLater": 35
           },
           "UpdateSummary": {
@@ -1243,7 +1292,7 @@
           "ProductVersion": "26.0",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2025-09-15",
+          "ReleaseDate": "2025-09-15T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/125115",
           "SecurityInfoContext": "visionOS 26.0 was released on September 15, 2025. This release addressed 23 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
@@ -1279,7 +1328,7 @@
           "SupersededBy": {
             "ProductVersion": "26.0.1",
             "Build": "",
-            "ReleaseDate": "2025-09-29",
+            "ReleaseDate": "2025-09-29T00:00:00Z",
             "DaysLater": 14
           },
           "UpdateSummary": {
@@ -1307,17 +1356,17 @@
         "ProductVersion": "2.6",
         "Build": "",
         "AllBuilds": [],
-        "ReleaseDate": "2025-07-29",
+        "ReleaseDate": "2025-07-29T00:00:00Z",
         "ReleaseType": "OS",
         "SecurityInfo": "https://support.apple.com/en-us/124154",
-        "SecurityInfoContext": "visionOS has been updated to version 2.6, released on July 29, 2025. This update addresses 26 security issues and is the most recent approved version.",
+        "SecurityInfoContext": "visionOS has been updated to version 2.6, released on July 29, 2025. This update addresses 26 security issues (including one actively exploited, and one exploited in other products per CISA KEV) and is the most recent approved version.",
         "SupportedDevices": [],
         "CVEs": {
           "CVE-2025-31273": {},
           "CVE-2025-31277": {
             "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-31277",
-            "InKEV": true,
-            "Severity": "High"
+            "ActivelyExploited": true,
+            "InKEV": true
           },
           "CVE-2025-31278": {},
           "CVE-2025-31281": {},
@@ -1341,8 +1390,8 @@
           "CVE-2025-43282": {},
           "CVE-2025-6558": {
             "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-6558",
-            "InKEV": true,
-            "Severity": "High"
+            "ActivelyExploited": true,
+            "InKEV": true
           },
           "CVE-2025-6965": {},
           "CVE-2025-7424": {},
@@ -1355,11 +1404,12 @@
         "UniqueCVEsCount": 26,
         "DaysSincePreviousRelease": 78,
         "UpdateSummary": {
-          "Priority": "high",
-          "Summary": "Addresses 26 security issues",
-          "Recommendation": "Update to stay secure - security fixes available",
+          "Priority": "critical",
+          "Summary": "Contains 1 actively exploited vulnerability and 1 vulnerability exploited in other products (CISA KEV: Google Chromium)",
+          "Recommendation": "Update immediately - actively exploited vulnerabilities",
           "Stats": {
-            "Exploited": 0,
+            "Exploited": 2,
+            "ExploitedElsewhere": 1,
             "Critical": 0,
             "High": 0,
             "Medium": 0,
@@ -1376,17 +1426,17 @@
           "ProductVersion": "2.6",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2025-07-29",
+          "ReleaseDate": "2025-07-29T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/124154",
-          "SecurityInfoContext": "visionOS has been updated to version 2.6, released on July 29, 2025. This update addresses 26 security issues and is the most recent approved version.",
+          "SecurityInfoContext": "visionOS has been updated to version 2.6, released on July 29, 2025. This update addresses 26 security issues (including one actively exploited, and one exploited in other products per CISA KEV) and is the most recent approved version.",
           "SupportedDevices": [],
           "CVEs": {
             "CVE-2025-31273": {},
             "CVE-2025-31277": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-31277",
-              "InKEV": true,
-              "Severity": "High"
+              "ActivelyExploited": true,
+              "InKEV": true
             },
             "CVE-2025-31278": {},
             "CVE-2025-31281": {},
@@ -1410,8 +1460,8 @@
             "CVE-2025-43282": {},
             "CVE-2025-6558": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-6558",
-              "InKEV": true,
-              "Severity": "High"
+              "ActivelyExploited": true,
+              "InKEV": true
             },
             "CVE-2025-6965": {},
             "CVE-2025-7424": {},
@@ -1424,11 +1474,12 @@
           "UniqueCVEsCount": 26,
           "DaysSincePreviousRelease": 78,
           "UpdateSummary": {
-            "Priority": "high",
-            "Summary": "Addresses 26 security issues",
-            "Recommendation": "Update to stay secure - security fixes available",
+            "Priority": "critical",
+            "Summary": "Contains 1 actively exploited vulnerability and 1 vulnerability exploited in other products (CISA KEV: Google Chromium)",
+            "Recommendation": "Update immediately - actively exploited vulnerabilities",
             "Stats": {
-              "Exploited": 0,
+              "Exploited": 2,
+              "ExploitedElsewhere": 1,
               "Critical": 0,
               "High": 0,
               "Medium": 0,
@@ -1444,7 +1495,7 @@
           "ProductVersion": "2.5",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2025-05-12",
+          "ReleaseDate": "2025-05-12T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/122721",
           "SecurityInfoContext": "visionOS 2.5 was released on May 12, 2025. This release addressed 28 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
@@ -1485,7 +1536,7 @@
           "SupersededBy": {
             "ProductVersion": "2.6",
             "Build": "",
-            "ReleaseDate": "2025-07-29",
+            "ReleaseDate": "2025-07-29T00:00:00Z",
             "DaysLater": 78
           },
           "UpdateSummary": {
@@ -1509,21 +1560,23 @@
           "ProductVersion": "2.4.1",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2025-04-16",
+          "ReleaseDate": "2025-04-16T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/122402",
-          "SecurityInfoContext": "visionOS 2.4.1 was released on April 16, 2025. This release addressed 2 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
+          "SecurityInfoContext": "visionOS 2.4.1 was released on April 16, 2025. This release addressed 2 security issues (including 2 actively exploited vulnerabilities). Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [],
           "CVEs": {
             "CVE-2025-31200": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-31200",
+              "ActivelyExploited": true,
               "InKEV": true,
-              "Severity": "High"
+              "AppleExploitationNotes": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on iOS."
             },
             "CVE-2025-31201": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-31201",
+              "ActivelyExploited": true,
               "InKEV": true,
-              "Severity": "High"
+              "AppleExploitationNotes": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on iOS."
             }
           },
           "ActivelyExploitedCVEs": [
@@ -1535,15 +1588,15 @@
           "SupersededBy": {
             "ProductVersion": "2.5",
             "Build": "",
-            "ReleaseDate": "2025-05-12",
+            "ReleaseDate": "2025-05-12T00:00:00Z",
             "DaysLater": 26
           },
           "UpdateSummary": {
-            "Priority": "medium",
-            "Summary": "Addresses 2 security issues",
-            "Recommendation": "Update to stay secure - security fixes available",
+            "Priority": "critical",
+            "Summary": "Contains 2 actively exploited vulnerabilities",
+            "Recommendation": "Update immediately - actively exploited vulnerabilities",
             "Stats": {
-              "Exploited": 0,
+              "Exploited": 2,
               "Critical": 0,
               "High": 0,
               "Medium": 0,
@@ -1559,7 +1612,7 @@
           "ProductVersion": "2.4",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2025-03-31",
+          "ReleaseDate": "2025-03-31T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/122378",
           "SecurityInfoContext": "visionOS 2.4 was released on March 31, 2025. This release addressed 52 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
@@ -1624,7 +1677,7 @@
           "SupersededBy": {
             "ProductVersion": "2.4.1",
             "Build": "",
-            "ReleaseDate": "2025-04-16",
+            "ReleaseDate": "2025-04-16T00:00:00Z",
             "DaysLater": 16
           },
           "UpdateSummary": {
@@ -1648,16 +1701,17 @@
           "ProductVersion": "2.3.2",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2025-03-11",
+          "ReleaseDate": "2025-03-11T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/122284",
-          "SecurityInfoContext": "visionOS 2.3.2 was released on March 11, 2025. This release addressed one security issue. Newer updates are now available, so please check to see if they apply to your devices.",
+          "SecurityInfoContext": "visionOS 2.3.2 was released on March 11, 2025. This release addressed one security issue (including one actively exploited vulnerability). Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [],
           "CVEs": {
             "CVE-2025-24201": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-24201",
+              "ActivelyExploited": true,
               "InKEV": true,
-              "Severity": "High"
+              "AppleExploitationNotes": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 17.2.) Description: An out-of-bounds write issue was addressed with improved checks to prevent unauthorized actions."
             }
           },
           "ActivelyExploitedCVEs": [
@@ -1668,15 +1722,15 @@
           "SupersededBy": {
             "ProductVersion": "2.4",
             "Build": "",
-            "ReleaseDate": "2025-03-31",
+            "ReleaseDate": "2025-03-31T00:00:00Z",
             "DaysLater": 20
           },
           "UpdateSummary": {
-            "Priority": "medium",
-            "Summary": "Addresses 1 security issue",
-            "Recommendation": "Update to stay secure - security fixes available",
+            "Priority": "critical",
+            "Summary": "Contains 1 actively exploited vulnerability",
+            "Recommendation": "Update immediately - actively exploited vulnerabilities",
             "Stats": {
-              "Exploited": 0,
+              "Exploited": 1,
               "Critical": 0,
               "High": 0,
               "Medium": 0,
@@ -1692,16 +1746,17 @@
           "ProductVersion": "2.3.1",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2025-02-10",
+          "ReleaseDate": "2025-02-10T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/122904",
-          "SecurityInfoContext": "visionOS 2.3.1 was released on February 10, 2025. This release addressed one security issue. Newer updates are now available, so please check to see if they apply to your devices.",
+          "SecurityInfoContext": "visionOS 2.3.1 was released on February 10, 2025. This release addressed one security issue (including one actively exploited vulnerability). Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [],
           "CVEs": {
             "CVE-2025-43200": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-43200",
+              "ActivelyExploited": true,
               "InKEV": true,
-              "Severity": "High"
+              "AppleExploitationNotes": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals."
             }
           },
           "ActivelyExploitedCVEs": [
@@ -1712,15 +1767,15 @@
           "SupersededBy": {
             "ProductVersion": "2.3.2",
             "Build": "",
-            "ReleaseDate": "2025-03-11",
+            "ReleaseDate": "2025-03-11T00:00:00Z",
             "DaysLater": 29
           },
           "UpdateSummary": {
-            "Priority": "medium",
-            "Summary": "Addresses 1 security issue",
-            "Recommendation": "Update to stay secure - security fixes available",
+            "Priority": "critical",
+            "Summary": "Contains 1 actively exploited vulnerability",
+            "Recommendation": "Update immediately - actively exploited vulnerabilities",
             "Stats": {
-              "Exploited": 0,
+              "Exploited": 1,
               "Critical": 0,
               "High": 0,
               "Medium": 0,
@@ -1736,17 +1791,18 @@
           "ProductVersion": "2.3",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2025-01-27",
+          "ReleaseDate": "2025-01-27T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/122073",
-          "SecurityInfoContext": "visionOS 2.3 was released on January 27, 2025. This release addressed 28 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
+          "SecurityInfoContext": "visionOS 2.3 was released on January 27, 2025. This release addressed 28 security issues (including one actively exploited vulnerability). Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [],
           "CVEs": {
             "CVE-2024-55549": {},
             "CVE-2025-24085": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-24085",
+              "ActivelyExploited": true,
               "InKEV": true,
-              "Severity": "High"
+              "AppleExploitationNotes": "Apple is aware of a report that this issue may have been actively exploited against versions of iOS before iOS 17.2."
             },
             "CVE-2025-24086": {},
             "CVE-2025-24111": {},
@@ -1783,15 +1839,15 @@
           "SupersededBy": {
             "ProductVersion": "2.3.1",
             "Build": "",
-            "ReleaseDate": "2025-02-10",
+            "ReleaseDate": "2025-02-10T00:00:00Z",
             "DaysLater": 14
           },
           "UpdateSummary": {
-            "Priority": "high",
-            "Summary": "Addresses 28 security issues",
-            "Recommendation": "Update to stay secure - security fixes available",
+            "Priority": "critical",
+            "Summary": "Contains 1 actively exploited vulnerability",
+            "Recommendation": "Update immediately - actively exploited vulnerabilities",
             "Stats": {
-              "Exploited": 0,
+              "Exploited": 1,
               "Critical": 0,
               "High": 0,
               "Medium": 0,
@@ -1807,7 +1863,7 @@
           "ProductVersion": "2.2",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2024-12-11",
+          "ReleaseDate": "2024-12-11T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/121845",
           "SecurityInfoContext": "visionOS 2.2 was released on December 11, 2024. This release addressed 21 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
@@ -1841,7 +1897,7 @@
           "SupersededBy": {
             "ProductVersion": "2.3",
             "Build": "",
-            "ReleaseDate": "2025-01-27",
+            "ReleaseDate": "2025-01-27T00:00:00Z",
             "DaysLater": 47
           },
           "UpdateSummary": {
@@ -1865,21 +1921,23 @@
           "ProductVersion": "2.1.1",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2024-11-19",
+          "ReleaseDate": "2024-11-19T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/121755",
-          "SecurityInfoContext": "visionOS 2.1.1 was released on November 19, 2024. This release addressed 2 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
+          "SecurityInfoContext": "visionOS 2.1.1 was released on November 19, 2024. This release addressed 2 security issues (including 2 actively exploited vulnerabilities). Newer updates are now available, so please check to see if they apply to your devices.",
           "SupportedDevices": [],
           "CVEs": {
             "CVE-2024-44308": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-44308",
+              "ActivelyExploited": true,
               "InKEV": true,
-              "Severity": "High"
+              "AppleExploitationNotes": "Apple is aware of a report that this issue may have been actively exploited on Intel-based Mac systems."
             },
             "CVE-2024-44309": {
               "NISTURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-44309",
+              "ActivelyExploited": true,
               "InKEV": true,
-              "Severity": "High"
+              "AppleExploitationNotes": "Apple is aware of a report that this issue may have been actively exploited on Intel-based Mac systems."
             }
           },
           "ActivelyExploitedCVEs": [
@@ -1891,15 +1949,15 @@
           "SupersededBy": {
             "ProductVersion": "2.2",
             "Build": "",
-            "ReleaseDate": "2024-12-11",
+            "ReleaseDate": "2024-12-11T00:00:00Z",
             "DaysLater": 22
           },
           "UpdateSummary": {
-            "Priority": "medium",
-            "Summary": "Addresses 2 security issues",
-            "Recommendation": "Update to stay secure - security fixes available",
+            "Priority": "critical",
+            "Summary": "Contains 2 actively exploited vulnerabilities",
+            "Recommendation": "Update immediately - actively exploited vulnerabilities",
             "Stats": {
-              "Exploited": 0,
+              "Exploited": 2,
               "Critical": 0,
               "High": 0,
               "Medium": 0,
@@ -1915,7 +1973,7 @@
           "ProductVersion": "2.1",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2024-10-28",
+          "ReleaseDate": "2024-10-28T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/121566",
           "SecurityInfoContext": "visionOS 2.1 was released on October 28, 2024. This release addressed 26 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
@@ -1954,7 +2012,7 @@
           "SupersededBy": {
             "ProductVersion": "2.1.1",
             "Build": "",
-            "ReleaseDate": "2024-11-19",
+            "ReleaseDate": "2024-11-19T00:00:00Z",
             "DaysLater": 22
           },
           "UpdateSummary": {
@@ -1978,7 +2036,7 @@
           "ProductVersion": "2.0.1",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2024-10-03",
+          "ReleaseDate": "2024-10-03T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/100100",
           "SecurityInfoContext": "visionOS 2.0.1 was released on October 03, 2024. This update has no published CVE entries. Newer updates are now available, so please check to see if they apply to your devices.",
@@ -1990,7 +2048,7 @@
           "SupersededBy": {
             "ProductVersion": "2.1",
             "Build": "",
-            "ReleaseDate": "2024-10-28",
+            "ReleaseDate": "2024-10-28T00:00:00Z",
             "DaysLater": 25
           },
           "UpdateSummary": {
@@ -2014,7 +2072,7 @@
           "ProductVersion": "2.0",
           "Build": "",
           "AllBuilds": [],
-          "ReleaseDate": "2024-09-16",
+          "ReleaseDate": "2024-09-16T00:00:00Z",
           "ReleaseType": "OS",
           "SecurityInfo": "https://support.apple.com/en-us/121249",
           "SecurityInfoContext": "visionOS 2.0 was released on September 16, 2024. This release addressed 21 security issues. Newer updates are now available, so please check to see if they apply to your devices.",
@@ -2048,7 +2106,7 @@
           "SupersededBy": {
             "ProductVersion": "2.0.1",
             "Build": "",
-            "ReleaseDate": "2024-10-03",
+            "ReleaseDate": "2024-10-03T00:00:00Z",
             "DaysLater": 17
           },
           "UpdateSummary": {
@@ -2077,5 +2135,3124 @@
       "MarketingName": "Vision Pro (M5)"
     }
   },
-  "BackgroundSecurityImprovements": {}
+  "BackgroundSecurityImprovements": {},
+  "Sources": {
+    "Apple": {
+      "Layer": 1,
+      "Name": "Apple Product Security",
+      "URL": "https://support.apple.com/en-us/100100",
+      "Format": "CSAF 2.1 + HTML",
+      "Retrieved": "2026-12-10T20:12:54.042656984Z"
+    },
+    "KEV": {
+      "Layer": 2,
+      "Name": "CISA Known Exploited Vulnerabilities",
+      "URL": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "Version": "2026.12.10"
+    }
+  },
+  "CVEDetails": {
+    "CVE-2022-26704": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Spotlight",
+        "Impact": "An app may be able to gain elevated privileges",
+        "Description": "A validation issue existed in the handling of symlinks. This issue was addressed with improved validation of symlinks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2024-44308": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "Apple",
+        "KEV"
+      ],
+      "Apple": {
+        "ExploitedStatement": "Apple is aware of a report that this issue may have been actively exploited on Intel-based Mac systems."
+      },
+      "KEV": {
+        "DateAdded": "2024-11-21",
+        "DueDate": "2024-12-12",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Apple",
+        "Product": "Multiple Products"
+      }
+    },
+    "CVE-2024-44309": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "Apple",
+        "KEV"
+      ],
+      "Apple": {
+        "ExploitedStatement": "Apple is aware of a report that this issue may have been actively exploited on Intel-based Mac systems."
+      },
+      "KEV": {
+        "DateAdded": "2024-11-21",
+        "DueDate": "2024-12-12",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Apple",
+        "Product": "Multiple Products"
+      }
+    },
+    "CVE-2025-14174": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "Apple",
+        "KEV"
+      ],
+      "Apple": {
+        "ExploitedStatement": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 26."
+      },
+      "KEV": {
+        "DateAdded": "2025-12-12",
+        "DueDate": "2026-01-02",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Google",
+        "Product": "Chromium"
+      }
+    },
+    "CVE-2025-24085": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "Apple",
+        "KEV"
+      ],
+      "Apple": {
+        "ExploitedStatement": "Apple is aware of a report that this issue may have been actively exploited against versions of iOS before iOS 17.2."
+      },
+      "KEV": {
+        "DateAdded": "2025-01-29",
+        "DueDate": "2025-02-19",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Apple",
+        "Product": "Multiple Products"
+      }
+    },
+    "CVE-2025-24201": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "Apple",
+        "KEV"
+      ],
+      "Apple": {
+        "ExploitedStatement": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 17.2.) Description: An out-of-bounds write issue was addressed with improved checks to prevent unauthorized actions."
+      },
+      "KEV": {
+        "DateAdded": "2025-03-13",
+        "DueDate": "2025-04-03",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Apple",
+        "Product": "Multiple Products"
+      }
+    },
+    "CVE-2025-31200": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "Apple",
+        "KEV"
+      ],
+      "Apple": {
+        "ExploitedStatement": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on iOS."
+      },
+      "KEV": {
+        "DateAdded": "2025-04-17",
+        "DueDate": "2025-05-08",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Apple",
+        "Product": "Multiple Products"
+      }
+    },
+    "CVE-2025-31201": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "Apple",
+        "KEV"
+      ],
+      "Apple": {
+        "ExploitedStatement": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on iOS."
+      },
+      "KEV": {
+        "DateAdded": "2025-04-17",
+        "DueDate": "2025-05-08",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Apple",
+        "Product": "Multiple Products"
+      }
+    },
+    "CVE-2025-31277": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "KEV"
+      ],
+      "KEV": {
+        "DateAdded": "2026-03-20",
+        "DueDate": "2026-04-03",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Apple",
+        "Product": "Multiple Products"
+      }
+    },
+    "CVE-2025-43200": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "Apple",
+        "KEV"
+      ],
+      "Apple": {
+        "ExploitedStatement": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals."
+      },
+      "KEV": {
+        "DateAdded": "2025-06-16",
+        "DueDate": "2025-07-07",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Apple",
+        "Product": "Multiple Products"
+      }
+    },
+    "CVE-2025-43510": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "KEV"
+      ],
+      "KEV": {
+        "DateAdded": "2026-03-20",
+        "DueDate": "2026-04-03",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Apple",
+        "Product": "Multiple Products"
+      }
+    },
+    "CVE-2025-43520": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "KEV"
+      ],
+      "KEV": {
+        "DateAdded": "2026-03-20",
+        "DueDate": "2026-04-03",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Apple",
+        "Product": "Multiple Products"
+      }
+    },
+    "CVE-2025-43529": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "Apple",
+        "KEV"
+      ],
+      "Apple": {
+        "ExploitedStatement": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 26."
+      },
+      "KEV": {
+        "DateAdded": "2025-12-15",
+        "DueDate": "2026-01-05",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Apple",
+        "Product": "Multiple Products"
+      }
+    },
+    "CVE-2025-6558": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "KEV"
+      ],
+      "KEV": {
+        "DateAdded": "2025-07-22",
+        "DueDate": "2025-08-12",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Google",
+        "Product": "Chromium"
+      }
+    },
+    "CVE-2026-111497": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "KEV"
+      ],
+      "Apple": {
+        "Advisory": "APPLE-SA-149724",
+        "Component": "brotli",
+        "Impact": "Processing maliciously crafted input may lead to memory corruption",
+        "Description": "An out-of-bounds write issue was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      },
+      "KEV": {
+        "DateAdded": "2026-10-27",
+        "DueDate": "2026-11-10",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Google",
+        "Product": "Brotli"
+      }
+    },
+    "CVE-2026-112413": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Model I/O",
+        "Impact": "Processing a maliciously crafted file may lead to unexpected app termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112414": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Mail",
+        "Impact": "Processing a maliciously crafted message may lead to a denial-of-service",
+        "Description": "A stack overflow was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112415": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "AppleAVD",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt process memory",
+        "Description": "An out-of-bounds write was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112416": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "AppleAVD",
+        "Impact": "Processing a maliciously crafted video file may lead to unexpected app termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112417": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "RealityKit",
+        "Impact": "Processing a maliciously crafted 3D model may lead to memory corruption",
+        "Description": "An integer overflow was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112423": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "SceneKit",
+        "Impact": "Processing a maliciously crafted file may lead to a denial-of-service or potentially disclose memory contents",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112425": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "SceneKit",
+        "Impact": "Processing a 3D model may result in disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112432": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "FontParser",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A logging issue was addressed with improved data redaction.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112446": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Accounts",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "This issue was addressed with additional entitlement checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112449": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Model I/O",
+        "Impact": "Processing a maliciously crafted 3D model may lead to memory corruption",
+        "Description": "An integer overflow was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112454": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "AppleAVD",
+        "Impact": "Processing a maliciously crafted video file may lead to unexpected app termination or corrupt process memory",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112455": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Shortcuts",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112461": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Model I/O",
+        "Impact": "Processing a maliciously crafted 3D model may lead to memory corruption",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112464": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "SceneKit",
+        "Impact": "Processing a maliciously crafted file may lead to heap corruption",
+        "Description": "An out-of-bounds write issue was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112466": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "AVEVideoEncoder",
+        "Impact": "An app may be able to cause unexpected system termination or read kernel memory",
+        "Description": "An out-of-bounds read was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112468": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "AVEVideoEncoder",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112469": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "AVEVideoEncoder",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112470": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "AVEVideoEncoder",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112474": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or write kernel memory",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112476": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112477": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "IOSurface",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "A race condition was addressed with improved locking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112485": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Model I/O",
+        "Impact": "Processing a maliciously crafted 3D model may lead to memory corruption",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112486": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Model I/O",
+        "Impact": "Processing a 3D model may lead to unexpected app termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112488": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may corrupt process memory",
+        "Description": "A buffer overflow issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112491": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "RealityKit",
+        "Impact": "Processing a maliciously crafted file may lead to unexpected app termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112500": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Mail",
+        "Impact": "The user's original email address may be leaked when using the Hide My Email feature",
+        "Description": "A logic issue was addressed with improved restrictions.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112501": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A race condition was addressed with improved state handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112514": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Kernel",
+        "Impact": "An attacker may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112515": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "IOHIDFamily",
+        "Impact": "An attacker may be able to cause unexpected system termination or read kernel memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112516": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112517": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "A use after free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112518": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Heimdal",
+        "Impact": "An attacker in a privileged network position may be able to impersonate a Kerberos KDC",
+        "Description": "An issue with signature validation was addressed with improved checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112546": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Audio",
+        "Impact": "Processing a maliciously crafted file may lead to unexpected app termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112559": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Shortcuts",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112560": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may result in disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112561": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may result in disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112563": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Model I/O",
+        "Impact": "Processing a maliciously crafted file may lead to unexpected app termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112565": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Model I/O",
+        "Impact": "Processing a maliciously crafted 3D model may lead to memory corruption",
+        "Description": "An integer overflow was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112566": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Bluetooth",
+        "Impact": "An attacker in physical proximity may be able to cause a denial-of-service",
+        "Description": "A null pointer dereference was addressed with improved validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112567": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Spotlight",
+        "Impact": "A malicious application may be able to bypass Privacy preferences",
+        "Description": "This issue was addressed with improved checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112571": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may result in disclosure of process memory",
+        "Description": "A memory initialization issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112576": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected changes to copy-on-write memory",
+        "Description": "A memory integrity issue was addressed with improved handling of copy-on-write pages.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112596": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "HomeKit",
+        "Impact": "Processing a maliciously crafted video file may lead to unexpected system termination",
+        "Description": "An integer overflow was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112599": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112606": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A type confusion issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112608": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Core Bluetooth",
+        "Impact": "Processing a maliciously crafted Bluetooth packet may result in disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112615": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process termination",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112616": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Screen Time",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved access control.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112618": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Files",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An access issue was addressed with improved access restrictions.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112619": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Calendar",
+        "Impact": "Processing a maliciously crafted calendar invitation may lead to memory corruption",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112620": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Wi-Fi",
+        "Impact": "An attacker in a privileged network position may be able to cause a denial-of-service",
+        "Description": "A denial-of-service issue was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112621": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "LinkPresentation",
+        "Impact": "Processing a maliciously crafted image may result in memory corruption",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112623": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to arbitrary code execution",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112624": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Kernel",
+        "Impact": "An app may be able to bypass Privacy preferences",
+        "Description": "This issue was addressed with improved checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112626": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit JavaScript Bindings",
+        "Impact": "Processing maliciously crafted web content may lead to arbitrary code execution",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112627": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may result in disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112628": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Spotlight",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "This issue was addressed with improved data access restriction.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112629": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may lead to unexpected app termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112632": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may result in disclosure of process memory",
+        "Description": "An uninitialized memory issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112634": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may lead to unexpected app termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112637": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit Canvas",
+        "Impact": "Processing maliciously crafted web content may lead to arbitrary code execution",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112638": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "CoreAudio",
+        "Impact": "An attacker in radio range may be able to cause unexpected system termination",
+        "Description": "A heap buffer overflow was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112639": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit Process Model",
+        "Impact": "Processing maliciously crafted web content may lead to arbitrary code execution",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112640": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to memory corruption",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112642": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "FontParser",
+        "Impact": "Processing a maliciously crafted font may result in the disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112646": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "SpringBoard",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt process memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112651": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to arbitrary code execution",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112652": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Security",
+        "Impact": "An malicious app may be able to bypass certificate validation",
+        "Description": "A logic issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112653": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process termination",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112654": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process termination",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112655": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to arbitrary code execution",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112656": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "CoreText",
+        "Impact": "Processing a maliciously crafted font may result in the disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112659": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to arbitrary code execution",
+        "Description": "A type confusion issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112660": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Photos Storage",
+        "Impact": "An app may be able to bypass certain Privacy preferences",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112665": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Kernel",
+        "Impact": "An app may be able to determine kernel memory layout",
+        "Description": "An information disclosure issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112671": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Mail",
+        "Impact": "A remote attacker may be able to cause a denial-of-service",
+        "Description": "A resource exhaustion issue was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112673": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process termination",
+        "Description": "A type confusion issue was addressed with improved state handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112676": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Photos Storage",
+        "Impact": "An app may be able to access a user's Photos Library",
+        "Description": "This issue was addressed with additional entitlement checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112678": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Calendar",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112679": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112680": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may result in the disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112682": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Messages",
+        "Impact": "A remote attacker may be able to cause unexpected app termination",
+        "Description": "An input validation issue was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112683": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "FontParser",
+        "Impact": "Processing a maliciously crafted font may lead to unexpected app termination or corrupt process memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112684": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
+        "Description": "This issue was addressed through improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112685": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Siri",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112686": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process termination",
+        "Description": "A race condition was addressed with improved locking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112690": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "App Store",
+        "Impact": "A remote attacker may be able to break out of the WebContent sandbox",
+        "Description": "This issue was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112691": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "SwiftUI",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "An out-of-bounds write issue was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112692": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "App Intents",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "This issue was addressed with additional entitlement checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112693": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112695": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process termination",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112696": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Apple Neural Engine",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112697": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to arbitrary code execution",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112699": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may result in the disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-112706": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "CoreMedia",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113896": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "FileProvider",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A race condition was addressed with additional validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113897": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit Process Model",
+        "Impact": "A remote attacker may be able to break out of Web Content sandbox",
+        "Description": "This issue was addressed by removing the vulnerable code.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113898": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Accounts",
+        "Impact": "A malicious application may be able to bypass Privacy preferences",
+        "Description": "A logging issue was addressed with improved data redaction.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113901": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebRTC",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113903": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to unexpected memory modification",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113904": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113907": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "CoreAudio",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt process memory",
+        "Description": "A buffer overflow issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113909": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Wi-Fi",
+        "Impact": "An attacker in physical proximity may be able to corrupt process memory",
+        "Description": "A memory corruption issue was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113910": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Compression",
+        "Impact": "An app may be able to disclose kernel memory",
+        "Description": "A memory initialization issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113912": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "CoreAudio",
+        "Impact": "Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory",
+        "Description": "An out-of-bounds access issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113913": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Security",
+        "Impact": "Processing web content may disclose sensitive information",
+        "Description": "An input validation issue was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113915": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "MediaAnalysis",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A race condition was addressed with additional validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113949": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to memory corruption",
+        "Description": "A type confusion issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113950": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "CoreGraphics",
+        "Impact": "Processing a maliciously crafted font may lead to unexpected app termination or corrupt process memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113960": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149724",
+        "Component": "Messages",
+        "Impact": "A user added to an iMessage group may be able to access messages sent before they joined",
+        "Description": "This issue was addressed by removing the vulnerable code.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113961": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149724",
+        "Component": "Messages",
+        "Impact": "A remote attacker may be able to join an iMessage group chat and receive its messages",
+        "Description": "An authorization issue was addressed with improved validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113963": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149724",
+        "Component": "App Intents",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113964": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149724",
+        "Component": "CoreUtils",
+        "Impact": "An attacker in Bluetooth range may be able to bypass the rate limit on pairing code attempts and pair with a device without user interaction",
+        "Description": "A logic issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113965": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149724",
+        "Component": "CoreUtils",
+        "Impact": "A malicious Bluetooth device may be able to establish a pairing without user interaction",
+        "Description": "This issue was addressed with improved checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113968": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149724",
+        "Component": "AirPlay",
+        "Impact": "An attacker in Bluetooth range may be able to bypass the rate limit on pairing code attempts",
+        "Description": "A logic issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113969": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149724",
+        "Component": "rapportd",
+        "Impact": "An attacker on the same network may be able to bypass the rate limit on AirPlay pairing code attempts",
+        "Description": "A logic issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-113970": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149724",
+        "Component": "Bluetooth",
+        "Impact": "An attacker in Bluetooth range may be able to corrupt process memory",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-20683": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Apple Account",
+        "Impact": "An app may be able to use the Sign In With Apple authentication flow to access the user's Apple Account",
+        "Description": "An authentication issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-20700": {
+      "Exploited": true,
+      "ExploitedSources": [
+        "Apple",
+        "KEV"
+      ],
+      "Apple": {
+        "ExploitedStatement": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 26."
+      },
+      "KEV": {
+        "DateAdded": "2026-02-12",
+        "DueDate": "2026-03-05",
+        "KnownRansomwareCampaignUse": "Unknown",
+        "VendorProject": "Apple",
+        "Product": "Multiple Products"
+      }
+    },
+    "CVE-2026-28850": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Shortcuts",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved state management",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-28864": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149227",
+        "Component": "Security",
+        "Impact": "A local attacker may gain access to user's Keychain items",
+        "Description": "This issue was addressed with improved permissions checking.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
+    "CVE-2026-28935": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-28966": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "RealityKit",
+        "Impact": "Processing a maliciously crafted file may lead to unexpected app termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-28968": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-28969": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "IOKit",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A use after free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-28991": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149523",
+        "Component": "Accelerate",
+        "Impact": "An app may be able to cause a denial-of-service",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "macOS Sequoia"
+      }
+    },
+    "CVE-2026-43686": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "Connecting to a malicious NFS server may lead to kernel memory corruption",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-43687": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "Connecting to a malicious NFS server may disclose kernel memory",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-43689": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "A malicious app may be able to gain root privileges",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-43695": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "NetworkExtension",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-43715": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149041",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to memory corruption",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
+    "CVE-2026-43785": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "File Bookmark",
+        "Impact": "An app may be able to modify a file it only had permission to read",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-43794": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to memory corruption",
+        "Description": "A memory corruption issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-43795": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-64715": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process crash",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-64718": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit Canvas",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-64736": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "IOMobileFrameBuffer",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds access issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-64752": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "CoreMedia",
+        "Impact": "Processing a maliciously crafted image may lead to arbitrary code execution",
+        "Description": "A memory corruption issue was addressed by removing the vulnerable code.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-64753": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may disclose sensitive user information",
+        "Description": "A permissions issue was addressed by removing the vulnerable code.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-64758": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149041",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted file may lead to unexpected app termination",
+        "Description": "The issue was addressed with improved bounds checks.",
+        "AvailableFor": "iPhone 11 and later, iPad Pro 12.9-inch 3rd generation and later, iPad Pro 11-inch 1st generation and later, iPad Air 3rd generation and later, iPad 8th generation and later, and iPad mini 5th generation and later"
+      }
+    },
+    "CVE-2026-64760": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "IOSurfaceAccelerator",
+        "Impact": "An app may be able to leak sensitive kernel state",
+        "Description": "An information leakage was addressed with additional validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-64778": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit History",
+        "Impact": "Visiting a maliciously crafted website may leak sensitive data",
+        "Description": "The issue was addressed with improved checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-64779": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit Storage",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "A memory corruption vulnerability was addressed with improved locking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-64780": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "The issue was addressed with improved checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-64781": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "The issue was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-64782": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "A memory corruption vulnerability was addressed with improved locking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-64784": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "An out-of-bounds access issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-64787": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process termination",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-64788": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "IOGPUFamily",
+        "Impact": "Processing maliciously crafted web content may lead to memory corruption",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65330": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65331": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "This issue was addressed through improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65332": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "This issue was addressed through improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65333": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "This issue was addressed through improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65334": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "A memory corruption issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65335": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "This issue was addressed through improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65336": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "This issue was addressed through improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65337": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "This issue was addressed through improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65338": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65339": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Audio",
+        "Impact": "An app may be able to leak sensitive user information",
+        "Description": "A logic issue was addressed with improved checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65340": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "This issue was addressed through improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65341": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to memory corruption",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65343": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "A remote attacker may be able to cause unexpected system termination",
+        "Description": "A use after free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65344": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "CoreMedia",
+        "Impact": "Processing a maliciously crafted video file may lead to unexpected app termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65346": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "ImageIO",
+        "Impact": "Processing an image may lead to arbitrary code execution",
+        "Description": "An integer overflow was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65347": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "ImageIO",
+        "Impact": "Processing an image may lead to a denial-of-service",
+        "Description": "The issue was addressed with improved checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65349": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or read kernel memory",
+        "Description": "An out-of-bounds read was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65350": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65351": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "This issue was addressed through improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65358": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A race condition was addressed with improved state handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65359": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "A local user may be able to cause unexpected system termination or read kernel memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65360": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A race condition was addressed with improved state handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65371": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149043",
+        "Component": "Kernel",
+        "Impact": "An app may be able to disclose kernel memory",
+        "Description": "This issue was addressed with improved redaction of sensitive information.",
+        "AvailableFor": "macOS Sequoia"
+      }
+    },
+    "CVE-2026-65377": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A memory corruption issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65385": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "IOKit",
+        "Impact": "A buffer overflow may result in memory corruption and unexpected app termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65390": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebRTC",
+        "Impact": "Processing maliciously crafted web content may lead to memory corruption",
+        "Description": "An integer overflow was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65391": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebRTC",
+        "Impact": "Processing maliciously crafted web content may lead to memory corruption",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65395": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may result in memory corruption",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65397": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Photos Storage",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65398": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "IOMobileFrameBuffer",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "An out-of-bounds access issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65399": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "copyfile",
+        "Impact": "An archive may be able to bypass Gatekeeper",
+        "Description": "A file quarantine bypass was addressed with additional checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65402": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A use after free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65403": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Reminders",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "This issue was addressed with improved checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65405": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to determine kernel memory layout",
+        "Description": "A memory initialization issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65406": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "BackgroundAssets",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A logic issue was addressed with improved validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65407": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "AppleAVD",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A use after free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65409": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Foundation",
+        "Impact": "An app may be able to cause a denial of service",
+        "Description": "A type confusion issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65410": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "AVEVideoEncoder",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "The issue was addressed with improved checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65411": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "MobileBackup",
+        "Impact": "An app may be able to modify protected parts of the file system",
+        "Description": "A path handling issue was addressed with improved validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65412": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "CoreText",
+        "Impact": "Processing web content may lead to a denial-of-service",
+        "Description": "A null pointer dereference was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65414": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Bluetooth",
+        "Impact": "A remote attacker may be able to cause unexpected app termination or arbitrary code execution",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-65415": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "A local user may be able to cause unexpected system termination or read kernel memory",
+        "Description": "A race condition was addressed with additional validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84487": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "SceneKit",
+        "Impact": "Processing a maliciously crafted file may result in disclosure of process memory",
+        "Description": "An integer overflow was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84491": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Photos Storage",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84492": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Graphics",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A race condition was addressed with improved state handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84494": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Apple Neural Engine",
+        "Impact": "An app may be able to cause unexpected system termination or write kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84495": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or write kernel memory",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84497": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Model I/O",
+        "Impact": "Opening a maliciously crafted file may lead to unexpected process termination",
+        "Description": "A buffer overflow was addressed with improved size validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84507": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "A race condition was addressed with improved state handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84508": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Security",
+        "Impact": "An app may be able to access protected user data",
+        "Description": "This issue was addressed with improved validation of the caller's access.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84511": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "CoreUI",
+        "Impact": "Processing a maliciously crafted asset catalog may lead to unexpected process termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84513": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Symptom Framework",
+        "Impact": "A malicious application may be able to determine a user's current location",
+        "Description": "A privacy issue was addressed with improved private data redaction for log entries.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84521": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A use after free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84523": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "APFS",
+        "Impact": "An app may be able to cause unexpected system termination or write kernel memory",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84524": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "FontParser",
+        "Impact": "Processing a maliciously crafted font file may lead to unexpected app termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84526": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "SceneKit",
+        "Impact": "Processing a maliciously crafted 3D scene may lead to unexpected process termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84527": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "TCC",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A logging issue was addressed with improved data redaction.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84530": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to disclose kernel memory",
+        "Description": "An information disclosure issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84532": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "RealityKit",
+        "Impact": "Opening a maliciously crafted file may cause unexpected process termination or disclose process memory",
+        "Description": "An out-of-bounds read issue was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84534": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "file_cmds",
+        "Impact": "Extracting a maliciously crafted archive may allow an attacker to write arbitrary files",
+        "Description": "A path handling issue was addressed with improved validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84546": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "SceneKit",
+        "Impact": "Processing a maliciously crafted 3D model may lead to memory corruption",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84551": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Sandbox",
+        "Impact": "An app may be able to bypass network restrictions",
+        "Description": "A logic issue was addressed with improved validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84560": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Bluetooth",
+        "Impact": "An app may gain unauthorized access to Bluetooth",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84561": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "A double free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84564": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may result in disclosure of process memory",
+        "Description": "An uninitialized memory issue was addressed with improved memory initialization.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84571": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "CoreUI",
+        "Impact": "Processing a maliciously crafted image may lead to unexpected app termination",
+        "Description": "A buffer overflow was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84575": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "CoreUI",
+        "Impact": "Processing a maliciously crafted file may lead to unexpected app termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84582": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "App Intents",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A privacy issue was addressed with improved access restrictions.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84583": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "AuthKit",
+        "Impact": "A local app may be able to read a persistent account identifier",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84595": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Apple Neural Engine",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84596": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "CoreText",
+        "Impact": "Processing a maliciously crafted font may result in the disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84597": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "FontParser",
+        "Impact": "Processing a maliciously crafted font may result in the disclosure of process memory",
+        "Description": "An out-of-bounds read issue was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84599": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination or corrupt kernel memory",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84600": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Shortcuts",
+        "Impact": "A malicious shortcut may be able to send messages without user confirmation",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84602": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A type confusion issue was addressed with improved checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84603": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Sandbox Profiles",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84606": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "iCloud",
+        "Impact": "An app may be able to identify a user across reinstalls",
+        "Description": "A privacy issue was addressed with improved handling of identifiers.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84607": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "AVEVideoEncoder",
+        "Impact": "A sandboxed app may be able to execute arbitrary code with kernel privileges",
+        "Description": "A race condition was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84609": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Software Update",
+        "Impact": "An app may be able to modify protected system files",
+        "Description": "A permissions issue was addressed with improved path validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84611": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "SceneKit",
+        "Impact": "Processing a maliciously crafted 3D model may lead to memory corruption",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84612": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "DeviceCheck",
+        "Impact": "An app may be able to read persistent device identifiers",
+        "Description": "An authorization issue was addressed with improved access control.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84613": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Bluetooth",
+        "Impact": "An attacker in radio range may be able to cause unexpected system termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84615": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Music",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84616": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "AVEVideoEncoder",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A type confusion issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84620": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "SceneKit",
+        "Impact": "Processing a maliciously crafted 3D model may lead to memory corruption",
+        "Description": "An integer overflow was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84622": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app with root privileges may be able to read uninitialized kernel memory",
+        "Description": "A memory initialization issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84624": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "CoreML",
+        "Impact": "A sandboxed app may be able to access restricted files",
+        "Description": "A permissions issue was addressed with improved path validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84625": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Sandbox Profiles",
+        "Impact": "An app may be able to fingerprint the user",
+        "Description": "A permissions issue was addressed with additional sandbox restrictions.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84626": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "NetworkExtension",
+        "Impact": "An app may be able to identify what other apps a user has installed",
+        "Description": "An information disclosure issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84627": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "RawCamera",
+        "Impact": "Processing a maliciously crafted image may lead to heap corruption",
+        "Description": "A buffer overflow was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84628": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "MediaRemote",
+        "Impact": "A sandboxed app may be able to access the System Keychain",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84629": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Photos Storage",
+        "Impact": "An app may be able to fingerprint the user",
+        "Description": "This issue was addressed with additional entitlement checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84630": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A race condition was addressed with improved state handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84632": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "SceneKit",
+        "Impact": "Processing a maliciously crafted 3D model may lead to memory corruption",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84634": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Apple Neural Engine",
+        "Impact": "An app may be able to cause unexpected system termination or write kernel memory",
+        "Description": "A race condition was addressed with additional validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84635": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected process termination",
+        "Description": "A logic issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-84636": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Wi-Fi Connectivity",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86870": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "libarchive",
+        "Impact": "Processing a maliciously crafted file may lead to unexpected app termination",
+        "Description": "A heap buffer overflow was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86872": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to unexpected behavior",
+        "Description": "A logic issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86876": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "CoreMedia",
+        "Impact": "A sandboxed process may be able to circumvent sandbox restrictions",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86881": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Security",
+        "Impact": "An attacker with a compromised intermediate certificate authority may be able to issue certificates with arbitrary extended key usages",
+        "Description": "A certificate validation issue was addressed with improved certificate validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86882": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Accelerate Framework",
+        "Impact": "Processing a maliciously crafted image may lead to unexpected process termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86883": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Managed Configuration",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "A privacy issue was addressed with improved handling of files.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86887": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Time Zone",
+        "Impact": "An app may be able to bypass certain Privacy preferences",
+        "Description": "A privacy issue was addressed by removing sensitive data.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86888": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "App Store",
+        "Impact": "A local app may be able to read a persistent account identifier",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86892": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "SpringBoard",
+        "Impact": "An app may be able to cause a denial-of-service",
+        "Description": "This issue was addressed with additional entitlement checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86893": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "CloudKit",
+        "Impact": "An app may be able to read device name",
+        "Description": "A permissions issue was addressed with additional restrictions.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86895": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "CloudKit",
+        "Impact": "A local app may be able to read a persistent account identifier",
+        "Description": "An information disclosure issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86897": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Safe Browsing",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "This issue was addressed with additional entitlement checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86898": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Opening a maliciously crafted webarchive file may lead to universal cross-site scripting",
+        "Description": "A logic issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86903": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to disclose kernel memory",
+        "Description": "An out-of-bounds read was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86905": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Authentication Services",
+        "Impact": "An app may be able to delete credentials stored in Keychain",
+        "Description": "This issue was addressed by removing the vulnerable code.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86913": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "CoreMedia",
+        "Impact": "Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory",
+        "Description": "A use after free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86918": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Accelerate Framework",
+        "Impact": "Processing a maliciously crafted image may lead to unexpected app termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86919": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Core Bluetooth",
+        "Impact": "An attacker with a paired Bluetooth device may be able to execute arbitrary code",
+        "Description": "A stack overflow was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86920": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Apple Intelligence",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86921": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Siri",
+        "Impact": "A local attacker may be able to overwrite restricted files",
+        "Description": "A permissions issue was addressed with improved validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86922": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to arbitrary code execution",
+        "Description": "A type confusion issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86925": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Quick Look",
+        "Impact": "An app may be able to access sensitive user data",
+        "Description": "An authorization issue was addressed with improved state management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86942": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Heimdal",
+        "Impact": "An app may be able to cause a denial-of-service",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86953": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Wi-Fi",
+        "Impact": "An attacker in physical proximity may be able to cause a denial-of-service",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86954": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may lead to unexpected app termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86957": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Wi-Fi",
+        "Impact": "An attacker in wireless proximity may be able to cause unexpected system termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86962": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A double free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86964": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "Kernel",
+        "Impact": "An app may be able to cause unexpected system termination",
+        "Description": "A null pointer dereference was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86966": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "copyfile",
+        "Impact": "An app may be able to modify protected parts of the file system",
+        "Description": "This issue was addressed with improved handling of symlinks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86968": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "System Preferences",
+        "Impact": "A malicious app may be able to access restricted system interfaces or launder launch attribution",
+        "Description": "An access issue was addressed with improved access control.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86970": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "FontParser",
+        "Impact": "Processing a maliciously crafted font may result in the disclosure of process memory",
+        "Description": "An out-of-bounds read was addressed with improved input validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86971": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "Accelerate Framework",
+        "Impact": "Processing a maliciously crafted image may lead to unexpected app termination",
+        "Description": "An out-of-bounds write issue was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86972": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "CoreAudio",
+        "Impact": "Processing a maliciously crafted audio file may lead to memory corruption",
+        "Description": "A buffer overflow was addressed with improved size validation.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86974": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to memory corruption",
+        "Description": "A type confusion issue was addressed with improved checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86975": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149038",
+        "Component": "ImageIO",
+        "Impact": "Processing a maliciously crafted image may lead to unexpected process termination",
+        "Description": "An out-of-bounds read was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86986": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "WebKit",
+        "Impact": "Processing maliciously crafted web content may lead to an unexpected Safari crash",
+        "Description": "A use-after-free issue was addressed with improved memory management.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86988": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "ColorSync",
+        "Impact": "Processing a maliciously crafted image may result in disclosure of process memory",
+        "Description": "The issue was addressed with improved checks.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86990": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "CoreMedia",
+        "Impact": "A malicious app may be able to access the camera without user permission",
+        "Description": "An access issue was addressed with improved access restrictions.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86991": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "SceneKit",
+        "Impact": "Processing a maliciously crafted file may lead to unexpected process termination",
+        "Description": "A buffer overflow was addressed with improved bounds checking.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    },
+    "CVE-2026-86992": {
+      "Exploited": false,
+      "Apple": {
+        "Advisory": "APPLE-SA-149526",
+        "Component": "CoreMedia",
+        "Impact": "Processing a maliciously crafted video file may lead to unexpected app termination",
+        "Description": "The issue was addressed with improved memory handling.",
+        "AvailableFor": "Apple Vision Pro (all models)"
+      }
+    }
+  }
 }

@@ -1,11 +1,11 @@
 {
-  "content_hash": "8344260ff7c9925a58136cf69fad193fae5f4cdd4b79149ff3bd0edd7b66da1d",
+  "content_hash": "aaedc09121fb3b645c1c1d31366d83d42b2c6f7e9c72d471e487a56d931341dc",
   "content_changed": true,
-  "generated_at": "2026-11-10T00:45:23.368224798Z",
+  "generated_at": "2026-12-10T20:12:55.388462004Z",
   "latest_releases": {
     "macos": {
       "version": "27.2.1",
-      "build": "26B8132",
+      "build": "26B131",
       "release_date": "2026-11-09T00:00:00Z",
       "url": "https://support.apple.com/en-us/149718",
       "cves_fixed": [
@@ -21,7 +21,12 @@
       "actively_exploited_count": 1,
       "total_cve_count": 8,
       "enterprise_link": null,
-      "updates_link": null
+      "updates_link": null,
+      "actively_exploited_cves": [
+        "CVE-2026-111497"
+      ],
+      "advisory_id": "APPLE-SA-149718",
+      "apple_severity": "Medium"
     },
     "ios": {
       "version": "27.2.1",
@@ -41,8 +46,13 @@
       ],
       "actively_exploited_count": 1,
       "total_cve_count": 9,
-      "enterprise_link": "https://support.apple.com/en-us/125073",
-      "updates_link": null
+      "enterprise_link": null,
+      "updates_link": null,
+      "actively_exploited_cves": [
+        "CVE-2026-111497"
+      ],
+      "advisory_id": "APPLE-SA-149715",
+      "apple_severity": "Medium"
     },
     "ipados": {
       "version": "27.2.1",
@@ -62,97 +72,42 @@
       ],
       "actively_exploited_count": 1,
       "total_cve_count": 9,
-      "enterprise_link": "https://support.apple.com/en-us/125073",
-      "updates_link": null
+      "enterprise_link": null,
+      "updates_link": null,
+      "actively_exploited_cves": [
+        "CVE-2026-111497"
+      ],
+      "advisory_id": "APPLE-SA-149715",
+      "apple_severity": "Medium"
     },
     "tvos": {
-      "version": "27.2",
-      "build": "24K6154",
-      "release_date": "2026-10-26",
-      "url": "https://support.apple.com/en-us/149524",
+      "version": "27.2.1",
+      "build": "24K6157",
+      "release_date": "2026-11-13T00:00:00Z",
+      "url": "https://support.apple.com/en-us/149721",
       "cves_fixed": [
-        "CVE-2026-112416",
-        "CVE-2026-112425",
-        "CVE-2026-112432",
-        "CVE-2026-112446",
-        "CVE-2026-112454",
-        "CVE-2026-112455",
-        "CVE-2026-112459",
-        "CVE-2026-112464",
-        "CVE-2026-112466",
-        "CVE-2026-112468",
-        "CVE-2026-112469",
-        "CVE-2026-112470",
-        "CVE-2026-112474",
-        "CVE-2026-112476",
-        "CVE-2026-112477",
-        "CVE-2026-112485",
-        "CVE-2026-112491",
-        "CVE-2026-112501",
-        "CVE-2026-112514",
-        "CVE-2026-112515",
-        "CVE-2026-112516",
-        "CVE-2026-112517",
-        "CVE-2026-112518",
-        "CVE-2026-112546",
-        "CVE-2026-112560",
-        "CVE-2026-112561",
-        "CVE-2026-112563",
-        "CVE-2026-112566",
-        "CVE-2026-112567",
-        "CVE-2026-112571",
-        "CVE-2026-112576",
-        "CVE-2026-112595",
-        "CVE-2026-112596",
-        "CVE-2026-112599",
-        "CVE-2026-112606",
-        "CVE-2026-112615",
-        "CVE-2026-112620",
-        "CVE-2026-112626",
-        "CVE-2026-112637",
-        "CVE-2026-112638",
-        "CVE-2026-112640",
-        "CVE-2026-112642",
-        "CVE-2026-112655",
-        "CVE-2026-112656",
-        "CVE-2026-112665",
-        "CVE-2026-112666",
-        "CVE-2026-112669",
-        "CVE-2026-112679",
-        "CVE-2026-112684",
-        "CVE-2026-112685",
-        "CVE-2026-112686",
-        "CVE-2026-112687",
-        "CVE-2026-112689",
-        "CVE-2026-112692",
-        "CVE-2026-112697",
-        "CVE-2026-112705",
-        "CVE-2026-112706",
-        "CVE-2026-113898",
-        "CVE-2026-113904",
-        "CVE-2026-113907",
-        "CVE-2026-113910",
-        "CVE-2026-113912",
-        "CVE-2026-113915",
-        "CVE-2026-113950",
-        "CVE-2026-65350",
-        "CVE-2026-84495",
-        "CVE-2026-86970",
-        "CVE-2026-86972",
-        "CVE-2026-86978",
-        "CVE-2026-86985",
-        "CVE-2026-86988",
-        "CVE-2026-86992"
+        "CVE-2026-111497",
+        "CVE-2026-113963",
+        "CVE-2026-113964",
+        "CVE-2026-113965",
+        "CVE-2026-113968",
+        "CVE-2026-113969",
+        "CVE-2026-113970"
       ],
-      "actively_exploited_count": 0,
-      "total_cve_count": 72,
+      "actively_exploited_count": 1,
+      "total_cve_count": 7,
       "enterprise_link": null,
-      "updates_link": null
+      "updates_link": null,
+      "actively_exploited_cves": [
+        "CVE-2026-111497"
+      ],
+      "advisory_id": "APPLE-SA-149721",
+      "apple_severity": "Medium"
     },
     "watchos": {
       "version": "27.2.1",
       "build": "24S6132",
-      "release_date": "2026-11-09",
+      "release_date": "2026-11-09T00:00:00Z",
       "url": "https://support.apple.com/en-us/149722",
       "cves_fixed": [
         "CVE-2026-111497",
@@ -168,12 +123,17 @@
       "actively_exploited_count": 1,
       "total_cve_count": 9,
       "enterprise_link": null,
-      "updates_link": null
+      "updates_link": null,
+      "actively_exploited_cves": [
+        "CVE-2026-111497"
+      ],
+      "advisory_id": "APPLE-SA-149722",
+      "apple_severity": "Medium"
     },
     "visionos": {
       "version": "27.2.1",
       "build": "24N6124",
-      "release_date": "2026-11-09",
+      "release_date": "2026-11-09T00:00:00Z",
       "url": "https://support.apple.com/en-us/149724",
       "cves_fixed": [
         "CVE-2026-111497",
@@ -189,7 +149,12 @@
       "actively_exploited_count": 1,
       "total_cve_count": 9,
       "enterprise_link": null,
-      "updates_link": null
+      "updates_link": null,
+      "actively_exploited_cves": [
+        "CVE-2026-111497"
+      ],
+      "advisory_id": "APPLE-SA-149724",
+      "apple_severity": "Medium"
     },
     "safari": {
       "version": "27.2",
@@ -231,54 +196,91 @@
         "CVE-2026-86985",
         "CVE-2026-86986"
       ],
-      "actively_exploited_count": 1,
+      "actively_exploited_count": 0,
       "total_cve_count": 33,
       "enterprise_link": null,
-      "updates_link": null
+      "updates_link": null,
+      "advisory_id": "APPLE-SA-149527",
+      "apple_severity": "Medium"
     }
   },
   "security_summary": {
-    "unique_cves_fixed": 101,
+    "unique_cves_fixed": 42,
     "kev_matches": 1,
-    "latest_wave_date": "2026-11-09T00:00:00Z",
+    "latest_wave_date": "2026-11-13T00:00:00Z",
     "kev_cve_list": [
       "CVE-2026-111497"
     ]
   },
   "beta_releases": {
-    "latest_wave": "2026-11-03",
+    "latest_wave": "2026-12-07",
     "macos": {
-      "version": "27.3 beta",
-      "build": "26C5035r",
-      "released": "2026-11-03"
+      "version": "27.3 RC",
+      "build": "26C60",
+      "released": "2026-12-07"
     },
     "ios": {
-      "version": "27.3 beta",
-      "build": "24C5037i",
-      "released": "2026-11-03"
+      "version": "27.3 RC",
+      "build": "24C65",
+      "released": "2026-12-07"
     },
     "ipados": {
-      "version": "27.3 beta",
-      "build": "24C5037i",
-      "released": "2026-11-03"
+      "version": "27.3 RC",
+      "build": "24C65",
+      "released": "2026-12-07"
     },
     "tvos": {
-      "version": "27.3 beta",
-      "build": "24K5286g",
-      "released": "2026-11-03"
+      "version": "27.3 RC",
+      "build": "24K311",
+      "released": "2026-12-07"
     },
     "watchos": {
-      "version": "27.3 beta",
-      "build": "24S5284h",
-      "released": "2026-11-03"
+      "version": "27.3 RC",
+      "build": "24S309",
+      "released": "2026-12-07"
     },
     "visionos": {
-      "version": "27.3 beta",
-      "build": "24N5286r",
-      "released": "2026-11-03"
+      "version": "27.3 RC",
+      "build": "24N310",
+      "released": "2026-12-07"
     }
   },
   "recent_releases": [
+    {
+      "release_date": "2026-12-10",
+      "name": "HomeView Software Version 27.3",
+      "platform": "other",
+      "version": "27.3",
+      "url": "https://support.apple.com/en-us/100100"
+    },
+    {
+      "release_date": "2026-12-02",
+      "name": "HomeView Software Version 27.2.2",
+      "platform": "other",
+      "version": "27.2.2",
+      "url": "https://support.apple.com/en-us/100100"
+    },
+    {
+      "release_date": "2026-11-18",
+      "name": "HomeView Software Version 27.2.1",
+      "platform": "other",
+      "version": "27.2.1",
+      "url": "https://support.apple.com/en-us/100100"
+    },
+    {
+      "release_date": "2026-11-13",
+      "name": "tvOS 27.2.1",
+      "platform": "tvos",
+      "version": "27.2.1",
+      "url": "https://support.apple.com/en-us/149721"
+    },
+    {
+      "release_date": "2026-11-12",
+      "name": "HomeView Software Version 27.2",
+      "platform": "other",
+      "version": "27.2",
+      "url": "https://support.apple.com/en-us/149851"
+    },
     {
       "release_date": "2026-11-09",
       "name": "iOS 18.7.12 and iPadOS 18.7.12",
@@ -300,8 +302,7 @@
       "name": "iOS 27.2.1 and iPadOS 27.2.1",
       "platform": "ios",
       "version": "27.2.1",
-      "url": "https://support.apple.com/en-us/149715",
-      "enterprise_link": "https://support.apple.com/en-us/125073"
+      "url": "https://support.apple.com/en-us/149715"
     },
     {
       "release_date": "2026-11-09",
@@ -318,43 +319,6 @@
       "url": "https://support.apple.com/en-us/149720",
       "enterprise_link": "https://support.apple.com/en-ca/121011",
       "updates_link": "https://support.apple.com/en-ca/120283"
-    },
-    {
-      "release_date": "2026-11-09",
-      "name": "macOS Tahoe 26.7.3",
-      "platform": "macos",
-      "version": "26.7.3",
-      "url": "https://support.apple.com/en-us/149719",
-      "enterprise_link": "https://support.apple.com/en-us/124963",
-      "updates_link": "https://support.apple.com/en-us/122868"
-    },
-    {
-      "release_date": "2026-11-09",
-      "name": "visionOS 27.2.1",
-      "platform": "visionos",
-      "version": "27.2.1",
-      "url": "https://support.apple.com/en-us/149724"
-    },
-    {
-      "release_date": "2026-11-09",
-      "name": "watchOS 26.6.1",
-      "platform": "watchos",
-      "version": "26.6.1",
-      "url": "https://support.apple.com/en-us/149723"
-    },
-    {
-      "release_date": "2026-11-09",
-      "name": "watchOS 27.2.1",
-      "platform": "watchos",
-      "version": "27.2.1",
-      "url": "https://support.apple.com/en-us/149722"
-    },
-    {
-      "release_date": "2026-10-29",
-      "name": "Xcode 27.2",
-      "platform": "other",
-      "version": "27.2",
-      "url": "https://support.apple.com/en-us/149589"
     }
   ]
 }

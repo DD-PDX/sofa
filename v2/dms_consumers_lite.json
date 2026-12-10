@@ -1,8 +1,8 @@
 {
   "Metadata": {
-    "SchemaVersion": "2026.04.11.2",
-    "ContentHash": "a2be071e147c492721d1bb3c0883e6408106e6bd4244091847afec35fdcfb22c",
-    "GeneratedAt": "2026-11-10T00:45:22.857023559+00:00",
+    "SchemaVersion": "2026.11.15.1",
+    "ContentHash": "0453c1f7e39ef9ca78273d575383bfbef400f812a9d3092af1c57ba595001876",
+    "GeneratedAt": "2026-12-10T20:12:54.917510040+00:00",
     "Description": "Lightweight DMS feed. Releases inherit SupportedDevices from their OS version unless overridden."
   },
   "Devices": {
@@ -22,8 +22,8 @@
       "MarketingName": "Apple TV 4K (1st generation)"
     },
     "J152FAP": {
-      "DeviceID": "MacPro7,1",
-      "MarketingName": "Mac Pro (2019)"
+      "DeviceID": "MacBookPro16,1",
+      "MarketingName": "MacBook Pro (16-inch, 2019)"
     },
     "J160AP": {
       "DeviceID": "MacPro7,1-Rack",
@@ -34,20 +34,20 @@
       "MarketingName": "Mac Pro (Rack, 2023)"
     },
     "J185AP": {
-      "DeviceID": "MacBookPro15,1",
-      "MarketingName": "MacBook Pro (15-inch, 2018)"
+      "DeviceID": "iMac20,1",
+      "MarketingName": "iMac (Retina 5K, 27-inch, 2020)"
     },
     "J185FAP": {
-      "DeviceID": "MacBookPro15,3",
-      "MarketingName": "MacBook Pro (15-inch, 2019)"
+      "DeviceID": "iMac20,2",
+      "MarketingName": "iMac (Retina 5K, 27-inch, 2020)"
     },
     "J214KAP": {
       "DeviceID": "MacBookPro16,2",
       "MarketingName": "MacBook Pro (13-inch, 2020, Four Thunderbolt 3 ports)"
     },
     "J215AP": {
-      "DeviceID": "MacBookPro16,3",
-      "MarketingName": "MacBook Pro (13-inch, 2020, Two Thunderbolt 3 ports)"
+      "DeviceID": "MacBookPro16,4",
+      "MarketingName": "MacBook Pro (16-inch, 2019)"
     },
     "J274AP": {
       "DeviceID": "Macmini9,1",
@@ -258,13 +258,16 @@
       "MarketingName": "Mac mini (M4 Pro, 2024)"
     },
     "J775cAP": {
-      "MarketingName": "J775cAP"
+      "DeviceID": "Mac17,14",
+      "MarketingName": "Mac Studio (M5 Max)"
     },
     "J775dAP": {
-      "MarketingName": "J775dAP"
+      "DeviceID": "Mac17,15",
+      "MarketingName": "Mac Studio (M5 Ultra)"
     },
     "J804AP": {
-      "MarketingName": "J804AP"
+      "DeviceID": "Mac18,1",
+      "MarketingName": "MacBook Pro (14-inch, M6)"
     },
     "J813AP": {
       "DeviceID": "Mac17,3",
@@ -275,25 +278,32 @@
       "MarketingName": "MacBook Air (15-inch, M5)"
     },
     "J833ctAP": {
-      "MarketingName": "J833ctAP"
+      "DeviceID": "Mac18,2",
+      "MarketingName": "iMac (24-inch, M6, 2026)"
     },
     "J873gAP": {
-      "MarketingName": "J873gAP"
+      "DeviceID": "Mac18,5",
+      "MarketingName": "Mac mini (M6)"
     },
     "J873sAP": {
-      "MarketingName": "J873sAP"
+      "DeviceID": "Mac17,16",
+      "MarketingName": "Mac mini (M5 Pro)"
     },
     "K114cAP": {
-      "MarketingName": "K114cAP"
+      "DeviceID": "Mac17,11",
+      "MarketingName": "MacBook Pro (14-inch PROLED XDR, M5 Pro or M5 Max)"
     },
     "K114sAP": {
-      "MarketingName": "K114sAP"
+      "DeviceID": "Mac17,13",
+      "MarketingName": "MacBook Pro (14-inch PROLED XDR, M5 Pro or M5 Max)"
     },
     "K116cAP": {
-      "MarketingName": "K116cAP"
+      "DeviceID": "Mac17,10",
+      "MarketingName": "MacBook Pro (16-inch PROLED XDR, M5 Pro or M5 Max)"
     },
     "K116sAP": {
-      "MarketingName": "K116sAP"
+      "DeviceID": "Mac17,12",
+      "MarketingName": "MacBook Pro (16-inch PROLED XDR, M5 Pro or M5 Max)"
     },
     "RealityDevice14,1": {
       "MarketingName": "Vision Pro"
@@ -819,7 +829,7 @@
               "Version": "27.2",
               "Build": "26B8125",
               "ReleaseDate": "2026-10-26T00:00:00Z",
-              "CVECount": 263,
+              "CVECount": 274,
               "ActivelyExploitedCount": 0
             },
             {
@@ -1042,7 +1052,7 @@
               "Version": "26.7.2",
               "Build": "25G332",
               "ReleaseDate": "2026-10-26T00:00:00Z",
-              "CVECount": 213,
+              "CVECount": 219,
               "ActivelyExploitedCount": 0
             },
             {
@@ -1645,7 +1655,7 @@
               "Version": "27.2",
               "Build": "24B92020",
               "ReleaseDate": "2026-10-26T00:00:00Z",
-              "CVECount": 163,
+              "CVECount": 172,
               "ActivelyExploitedCount": 0
             },
             {
@@ -1958,7 +1968,7 @@
               "Version": "26.7.2",
               "Build": "23H6128",
               "ReleaseDate": "2026-10-26T00:00:00Z",
-              "CVECount": 134,
+              "CVECount": 138,
               "ActivelyExploitedCount": 0
             },
             {
@@ -1984,14 +1994,14 @@
             },
             {
               "Version": "26.6.1",
-              "Build": "23G83",
+              "Build": "23U95",
               "ReleaseDate": "2026-08-17T00:00:00Z",
               "CVECount": 35,
               "ActivelyExploitedCount": 0
             },
             {
               "Version": "26.6",
-              "Build": "23G71",
+              "Build": "23L773",
               "ReleaseDate": "2026-07-27T00:00:00Z",
               "CVECount": 97,
               "ActivelyExploitedCount": 0
@@ -2104,7 +2114,7 @@
       "OSVersions": [
         {
           "OSVersion": "tvOS 27",
-          "LatestVersion": "27.2",
+          "LatestVersion": "27.2.1",
           "SupportedDevices": [
             "AppleTV11,1",
             "AppleTV14,1",
@@ -2112,16 +2122,23 @@
           ],
           "Releases": [
             {
+              "Version": "27.2.1",
+              "Build": "24K6157",
+              "ReleaseDate": "2026-11-13T00:00:00Z",
+              "CVECount": 7,
+              "ActivelyExploitedCount": 1
+            },
+            {
               "Version": "27.2",
               "Build": "24K6154",
-              "ReleaseDate": "2026-10-26",
-              "CVECount": 72,
+              "ReleaseDate": "2026-10-26T00:00:00Z",
+              "CVECount": 77,
               "ActivelyExploitedCount": 0
             },
             {
               "Version": "27.0",
               "Build": "24J6361",
-              "ReleaseDate": "2026-09-14",
+              "ReleaseDate": "2026-09-14T00:00:00Z",
               "CVECount": 101,
               "ActivelyExploitedCount": 0,
               "SupportedDevices": [
@@ -2144,7 +2161,7 @@
             {
               "Version": "26.6.1",
               "Build": "23L781",
-              "ReleaseDate": "2026-10-26",
+              "ReleaseDate": "2026-10-26T00:00:00Z",
               "CVECount": 0,
               "ActivelyExploitedCount": 0,
               "SupportedDevices": [
@@ -2155,14 +2172,14 @@
             {
               "Version": "26.6",
               "Build": "23L773",
-              "ReleaseDate": "2026-07-27",
+              "ReleaseDate": "2026-07-27T00:00:00Z",
               "CVECount": 106,
               "ActivelyExploitedCount": 0
             },
             {
               "Version": "26.5",
               "Build": "",
-              "ReleaseDate": "2026-05-11",
+              "ReleaseDate": "2026-05-11T00:00:00Z",
               "CVECount": 48,
               "ActivelyExploitedCount": 0,
               "SupportedDevices": [
@@ -2173,7 +2190,7 @@
             {
               "Version": "26.4",
               "Build": "",
-              "ReleaseDate": "2026-03-24",
+              "ReleaseDate": "2026-03-24T00:00:00Z",
               "CVECount": 19,
               "ActivelyExploitedCount": 0,
               "SupportedDevices": [
@@ -2184,7 +2201,7 @@
             {
               "Version": "26.3",
               "Build": "",
-              "ReleaseDate": "2026-02-11",
+              "ReleaseDate": "2026-02-11T00:00:00Z",
               "CVECount": 17,
               "ActivelyExploitedCount": 3,
               "SupportedDevices": [
@@ -2195,7 +2212,7 @@
             {
               "Version": "26.2",
               "Build": "",
-              "ReleaseDate": "2025-12-12",
+              "ReleaseDate": "2025-12-12T00:00:00Z",
               "CVECount": 18,
               "ActivelyExploitedCount": 2,
               "SupportedDevices": [
@@ -2206,7 +2223,7 @@
             {
               "Version": "26.1",
               "Build": "",
-              "ReleaseDate": "2025-11-03",
+              "ReleaseDate": "2025-11-03T00:00:00Z",
               "CVECount": 31,
               "ActivelyExploitedCount": 2,
               "SupportedDevices": [
@@ -2217,7 +2234,7 @@
             {
               "Version": "26.0.1",
               "Build": "",
-              "ReleaseDate": "2025-09-29",
+              "ReleaseDate": "2025-09-29T00:00:00Z",
               "CVECount": 0,
               "ActivelyExploitedCount": 0,
               "SupportedDevices": [
@@ -2228,7 +2245,7 @@
             {
               "Version": "26.0",
               "Build": "",
-              "ReleaseDate": "2025-09-15",
+              "ReleaseDate": "2025-09-15T00:00:00Z",
               "CVECount": 22,
               "ActivelyExploitedCount": 0,
               "SupportedDevices": [
@@ -2275,35 +2292,35 @@
             {
               "Version": "27.2.1",
               "Build": "24S6132",
-              "ReleaseDate": "2026-11-09",
+              "ReleaseDate": "2026-11-09T00:00:00Z",
               "CVECount": 9,
               "ActivelyExploitedCount": 1
             },
             {
               "Version": "27.2",
               "Build": "24S6118",
-              "ReleaseDate": "2026-10-26",
-              "CVECount": 62,
+              "ReleaseDate": "2026-10-26T00:00:00Z",
+              "CVECount": 65,
               "ActivelyExploitedCount": 0
             },
             {
               "Version": "27.0.1",
               "Build": "24R6365",
-              "ReleaseDate": "2026-09-28",
+              "ReleaseDate": "2026-09-28T00:00:00Z",
               "CVECount": 0,
               "ActivelyExploitedCount": 0
             },
             {
               "Version": "27.0.1",
               "Build": "24R6365",
-              "ReleaseDate": "2026-09-23",
+              "ReleaseDate": "2026-09-23T00:00:00Z",
               "CVECount": 0,
               "ActivelyExploitedCount": 0
             },
             {
               "Version": "27.0",
               "Build": "24R6364",
-              "ReleaseDate": "2026-09-14",
+              "ReleaseDate": "2026-09-14T00:00:00Z",
               "CVECount": 106,
               "ActivelyExploitedCount": 0
             }
@@ -2353,7 +2370,7 @@
             {
               "Version": "26.6.1",
               "Build": "23U95",
-              "ReleaseDate": "2026-11-09",
+              "ReleaseDate": "2026-11-09T00:00:00Z",
               "CVECount": 5,
               "ActivelyExploitedCount": 0,
               "SupportedDevices": [
@@ -2379,14 +2396,14 @@
             {
               "Version": "26.6",
               "Build": "23U67",
-              "ReleaseDate": "2026-07-27",
+              "ReleaseDate": "2026-07-27T00:00:00Z",
               "CVECount": 106,
               "ActivelyExploitedCount": 0
             },
             {
               "Version": "26.5",
               "Build": "",
-              "ReleaseDate": "2026-05-11",
+              "ReleaseDate": "2026-05-11T00:00:00Z",
               "CVECount": 46,
               "ActivelyExploitedCount": 0,
               "SupportedDevices": [
@@ -2412,7 +2429,7 @@
             {
               "Version": "26.4",
               "Build": "",
-              "ReleaseDate": "2026-03-24",
+              "ReleaseDate": "2026-03-24T00:00:00Z",
               "CVECount": 25,
               "ActivelyExploitedCount": 0,
               "SupportedDevices": [
@@ -2438,7 +2455,7 @@
             {
               "Version": "26.3",
               "Build": "",
-              "ReleaseDate": "2026-02-11",
+              "ReleaseDate": "2026-02-11T00:00:00Z",
               "CVECount": 19,
               "ActivelyExploitedCount": 3,
               "SupportedDevices": [
@@ -2464,7 +2481,7 @@
             {
               "Version": "26.2.1",
               "Build": "",
-              "ReleaseDate": "2026-01-26",
+              "ReleaseDate": "2026-01-26T00:00:00Z",
               "CVECount": 0,
               "ActivelyExploitedCount": 0,
               "SupportedDevices": [
@@ -2490,7 +2507,7 @@
             {
               "Version": "26.2",
               "Build": "",
-              "ReleaseDate": "2025-12-12",
+              "ReleaseDate": "2025-12-12T00:00:00Z",
               "CVECount": 26,
               "ActivelyExploitedCount": 2,
               "SupportedDevices": [
@@ -2516,7 +2533,7 @@
             {
               "Version": "26.1",
               "Build": "",
-              "ReleaseDate": "2025-11-03",
+              "ReleaseDate": "2025-11-03T00:00:00Z",
               "CVECount": 35,
               "ActivelyExploitedCount": 2,
               "SupportedDevices": [
@@ -2542,7 +2559,7 @@
             {
               "Version": "26.0.2",
               "Build": "",
-              "ReleaseDate": "2025-09-29",
+              "ReleaseDate": "2025-09-29T00:00:00Z",
               "CVECount": 0,
               "ActivelyExploitedCount": 0,
               "SupportedDevices": [
@@ -2568,7 +2585,7 @@
             {
               "Version": "26.0.1",
               "Build": "",
-              "ReleaseDate": "2025-09-18",
+              "ReleaseDate": "2025-09-18T00:00:00Z",
               "CVECount": 0,
               "ActivelyExploitedCount": 0,
               "SupportedDevices": [
@@ -2594,7 +2611,7 @@
             {
               "Version": "26.0",
               "Build": "",
-              "ReleaseDate": "2025-09-15",
+              "ReleaseDate": "2025-09-15T00:00:00Z",
               "CVECount": 24,
               "ActivelyExploitedCount": 0,
               "SupportedDevices": [
@@ -2635,28 +2652,28 @@
             {
               "Version": "27.2.1",
               "Build": "24N6124",
-              "ReleaseDate": "2026-11-09",
+              "ReleaseDate": "2026-11-09T00:00:00Z",
               "CVECount": 9,
               "ActivelyExploitedCount": 1
             },
             {
               "Version": "27.2",
               "Build": "24N6120",
-              "ReleaseDate": "2026-10-26",
-              "CVECount": 125,
+              "ReleaseDate": "2026-10-26T00:00:00Z",
+              "CVECount": 130,
               "ActivelyExploitedCount": 0
             },
             {
               "Version": "27.0.1",
               "Build": "24M6372",
-              "ReleaseDate": "2026-09-28",
+              "ReleaseDate": "2026-09-28T00:00:00Z",
               "CVECount": 0,
               "ActivelyExploitedCount": 0
             },
             {
               "Version": "27.0",
               "Build": "24M6362",
-              "ReleaseDate": "2026-09-14",
+              "ReleaseDate": "2026-09-14T00:00:00Z",
               "CVECount": 148,
               "ActivelyExploitedCount": 0
             }
@@ -2673,70 +2690,70 @@
             {
               "Version": "26.6.1",
               "Build": "23O780",
-              "ReleaseDate": "2026-08-17",
+              "ReleaseDate": "2026-08-17T00:00:00Z",
               "CVECount": 2,
               "ActivelyExploitedCount": 0
             },
             {
               "Version": "26.6",
               "Build": "23O770",
-              "ReleaseDate": "2026-07-27",
+              "ReleaseDate": "2026-07-27T00:00:00Z",
               "CVECount": 104,
               "ActivelyExploitedCount": 0
             },
             {
               "Version": "26.5",
               "Build": "23O471",
-              "ReleaseDate": "2026-05-11",
+              "ReleaseDate": "2026-05-11T00:00:00Z",
               "CVECount": 51,
               "ActivelyExploitedCount": 0
             },
             {
               "Version": "26.4",
               "Build": "23O247",
-              "ReleaseDate": "2026-03-24",
+              "ReleaseDate": "2026-03-24T00:00:00Z",
               "CVECount": 32,
               "ActivelyExploitedCount": 0
             },
             {
               "Version": "26.3.1",
               "Build": "23N630",
-              "ReleaseDate": "2026-02-26",
+              "ReleaseDate": "2026-02-26T00:00:00Z",
               "CVECount": 0,
               "ActivelyExploitedCount": 0
             },
             {
               "Version": "26.3",
               "Build": "23N6620",
-              "ReleaseDate": "2026-02-11",
+              "ReleaseDate": "2026-02-11T00:00:00Z",
               "CVECount": 31,
               "ActivelyExploitedCount": 3
             },
             {
               "Version": "26.2",
               "Build": "23N6301",
-              "ReleaseDate": "2025-12-12",
+              "ReleaseDate": "2025-12-12T00:00:00Z",
               "CVECount": 29,
               "ActivelyExploitedCount": 2
             },
             {
               "Version": "26.1",
               "Build": "",
-              "ReleaseDate": "2025-11-03",
+              "ReleaseDate": "2025-11-03T00:00:00Z",
               "CVECount": 46,
               "ActivelyExploitedCount": 2
             },
             {
               "Version": "26.0.1",
               "Build": "",
-              "ReleaseDate": "2025-09-29",
+              "ReleaseDate": "2025-09-29T00:00:00Z",
               "CVECount": 1,
               "ActivelyExploitedCount": 0
             },
             {
               "Version": "26.0",
               "Build": "",
-              "ReleaseDate": "2025-09-15",
+              "ReleaseDate": "2025-09-15T00:00:00Z",
               "CVECount": 23,
               "ActivelyExploitedCount": 0
             }

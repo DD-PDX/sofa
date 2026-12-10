@@ -113,6 +113,7 @@
               :devices="feedDevices"
               :platform="platform"
               :os-version="osData.OSVersion"
+              :product-keys="feedProductKeys"
             />
 
             <!-- Action Links -->
@@ -443,6 +444,7 @@ export default {
     return {
       osData: null,
       feedDevices: {},
+      feedProductKeys: null,
       installationApps: null,
       xProtectData: null,
       osImage: '',
@@ -558,7 +560,8 @@ export default {
             
             // Add iOS-specific links
             Object.entries(iOSVersionLinks).forEach(([title, url]) => {
-              if (title.includes('About iOS') || title.includes('What\'s new')) {
+              const iPadOnly = title.includes('iPadOS') && !title.includes('iOS/iPadOS')
+              if ((title.includes('About iOS') || title.includes('What\'s new')) && !iPadOnly) {
                 wantedLinks.push({ 
                   title, 
                   url, 
@@ -579,7 +582,8 @@ export default {
             
             // Add iPadOS-specific links
             Object.entries(iPadOSVersionLinks).forEach(([title, url]) => {
-              if (title.includes('About iPadOS') || title.includes('What\'s new')) {
+              const iPhoneOnly = title.includes('iOS') && !title.includes('iPadOS')
+              if ((title.includes('About iPadOS') || title.includes('What\'s new')) && !iPhoneOnly) {
                 wantedLinks.push({ 
                   title, 
                   url, 
@@ -768,6 +772,7 @@ export default {
 
         // Feed-level Devices map (code -> { MarketingName }) for device-specific cards
         this.feedDevices = data?.Devices || {}
+        this.feedProductKeys = data?.ProductKeys || null
 
         const version = this.title.split(' ').pop()
         console.log('Looking for version:', version, 'in data:', data)
@@ -975,8 +980,9 @@ export default {
         // 2. "About [Platform]" links (good overview)
         // 3. "Release Notes" (developer focused)
         
-        const enterpriseLink = this.essentialLinks.find(link => 
-          link.title === 'What\'s new for enterprise'
+        // Prefix match: Apple now titles them per platform ("... in iOS 27", "... in iPadOS 27")
+        const enterpriseLink = this.essentialLinks.find(link =>
+          link.title.startsWith('What\'s new for enterprise')
         );
         if (enterpriseLink) {
           return enterpriseLink.url;
